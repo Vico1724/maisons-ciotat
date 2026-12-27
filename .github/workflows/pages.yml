@@ -1,7 +1,7 @@
 name: Rivage · Maisons
 on:
   schedule:
-    - cron: '17 7,19 * * *'
+    - cron: '17 */4 * * *'
       timezone: Europe/Paris
   workflow_dispatch:
     inputs:
@@ -37,7 +37,7 @@ jobs:
       - name: Déterminer le mode
         id: mode
         env:
-          REFRESH: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh) }}
+          REFRESH: ${{ github.event_name != 'workflow_dispatch' || (github.event_name == 'workflow_dispatch' && inputs.refresh) }}
         run: echo "refresh=$REFRESH" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.mode.outputs.refresh == 'true'
@@ -77,3 +77,4 @@ jobs:
       - name: Publier le site
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
