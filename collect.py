@@ -51,10 +51,9 @@ def parse(a,src,base):
     if not city:return
     label=clean(a.h3) if c21 else clean(tag) if orpi else t
     raw=clean(a.select_one('.c-estate-thumb__price span.h4')) if orpi else label
-    if ter:raw=next((' '.join(x.split()) for x in a.stripped_strings if '€' in x),'')
-    price=n(one(r'\b(\d{1,3}(?: \d{3}){1,2}|\d{5,7}) *€',raw))
-    if not 50000<=price<=500000:return
-    if ter and re.search(r'\b\d{1,2} 1 \d{3} \d{3} €',t[:25]):return
+    if not orpi:raw=next((' '.join(x.split()) for x in (a.h3 if c21 else a).stripped_strings if '€' in x and not re.search(r'/ *m',x)),raw)
+    price=n(one(r'\b(\d{1,3}(?: \d{3})+|\d{5,}) *€',raw))
+    if price<50000:return
     kind='house'
     area=n(one(r'\b(\d{1,3}(?:[.,]\d+)?) *m(?:²| *2)\b',label))
     rooms=int(one(r'\b(\d{1,2}) pièces?',label) or 0)
@@ -82,6 +81,29 @@ def parse(a,src,base):
     for title,p in [('Jardin',r'jardin'),('Terrasse','terrasse'),('Stationnement','parking|garage|stationnement'),('Plain-pied','plain.pied'),('Piscine','piscine'),('À rénover','à rénover|travaux à prévoir|à restaurer'),('Copropriété','en copropriété|bien en copropri'),('Libre constructeur','libre constructeur'),('Vue mer','vue mer|vue sur (?:la )?mer'),('Exposition sud','plein sud|expos[ée]+ sud')]:
         if re.search(r'\b('+p+r')\b',t,re.I) and not re.search(r'(?:sans|pas de|aucun|hors|possibilité de) [^.,]{0,20}('+p+')',t,re.I):tags.append(title)
     return dict(id=hashlib.sha256(url.encode()).hexdigest()[:14],city=city,price=int(price),area=area,land=land,rooms=rooms,kind=kind,tags=tags,src=src,url=url,photo=photo)
+def album(row,soup,detail=False):
+    first=row.get('photo') or ''
+    if not first:return
+    seen={urlsplit(first).path.split('/')[-1]}
+    urls=[first]
+    for img in soup.select('img'):
+        u=urljoin(row['url'],img.get('data-src') or img.get('src') or '')
+        if not u.startswith('https://'):continue
+        if row['src']=='Orpi' and '--' in first and u.startswith(first.split('--')[0]+'--'):pass
+        elif row['src']=='LeSiteImmo' and u.startswith('https://www.lesiteimmo.com/api/listing-image/'+row['url'].rstrip('/').split('/')[-1]+'/'):
+            u=u.split('?')[0]+'?w=768&h=576&q=70'
+        elif row['src']=='LeSiteImmo' and detail and u.startswith('https://media.studio-net.fr/biens/'+row['url'].rstrip('/').split('/')[-1]+'/'):
+            u=u.split('?')[0]+'?w=704&h=458&q=80'
+        elif row['src']=='iad' and u.startswith(('https://images.iadfrance.fr/photos/realestate/','https://images.iadfrance.fr/property/broadcast/')):
+            if detail and not ('product-' in first and u.startswith(first.rsplit('-',1)[0]+'-')):continue
+            u=re.sub('width=[0-9]+','width=800',u)
+        else:continue
+        key=urlsplit(u).path.split('/')[-1]
+        if key not in seen:
+            urls.append(u);seen.add(key)
+            if len(urls)>=18:break
+    if len(urls)>len(row.get('photos',[])):row['photos']=urls
+past={}
 def scan(src):
     base='https://www.'+sources[src]+('.com' if src in ['Orpi','LeSiteImmo','SeLoger','Terrain Construction'] else '.fr')
     good=0
@@ -99,21 +121,33 @@ def scan(src):
             if cards:good+=1
             for card in cards:
                 row=parse(card,src,base)
-                if row:
-                    if src=='iad' and not any(v['id']==row['id'] for v in out):
+                if row and not any(v['id']==row['id'] for v in out):
+                    prev=past.get(row['id'],{})
+                    if row['photo'] and row['photo']==prev.get('photo'):row['photos']=prev.get('photos',[])
+                    album(row,card)
+                    if src=='iad':
                         if not rp.can_fetch(agent,row['url']):continue
-                        time.sleep(1)
+                        time.sleep(max(1,rp.crawl_delay(agent) or 0))
                         detail=BeautifulSoup(get(row['url']),'html.parser')
+                        album(row,detail,True)
                         desc=clean(detail.select_one('main') or detail)[:3800]
                         if len(desc)<250 or re.search('viager|mobil.?home|habitation légère|loisir|vendu loué|mise à prix|vente interactive|enchère|parts de|nue.propriété|usufruit|sous compromis|camping|vente à terme|bouquet',desc,re.I):continue
                         for term in ['Jardin','Terrasse','Piscine','Garage','À rénover']:
                             if term.lower() in desc.lower() and term not in row['tags']:row['tags'].append(term)
                     out.append(row)
+        if src in ('Orpi','LeSiteImmo'):
+            missing=[v for v in out if v.get('photo') and len(v.get('photos',[]))<2]
+            for row in sorted(missing,key=lambda v:(past.get(v['id'],{}).get('attempt',''),v['price']))[:22]:
+                if not rp.can_fetch(agent,row['url']):continue
+                time.sleep(max(1,rp.crawl_delay(agent) or 0))
+                row['attempt']=now.isoformat(timespec='minutes')
+                album(row,BeautifulSoup(get(row['url']),'html.parser'),True)
     except PermissionError:pass
     except Exception as e:print(src,type(e).__name__)
     print(src,good,len(out),flush=True)
     return src,good,out
 def main():
+    global past
     target=Path('site/data.json')
     old=json.loads(target.read_text()) if target.exists() else {}
     past={r['id']:r for r in old.get('items',[])}
@@ -125,6 +159,7 @@ def main():
             for row in rows:
                 key=row['id']
                 prev=past.get(key,{})
+                if 'attempt' in prev:row.setdefault('attempt',prev['attempt'])
                 history=prev.get('history',[])
                 if not history or history[-1][1]!=row['price']:history.append([today,row['price']])
                 row.update(first=prev.get('first',today),seen=today,history=history[-30:])
@@ -139,6 +174,6 @@ def main():
             a,t=edits[r['id']]
             if a:r['area']=a
             r['tags']=list(dict.fromkeys(t+r['tags']))
-    assert all(0<r['price']<=500000 and r['city'] in towns for r in data['items'])
+    assert all(0<r['price'] and r['city'] in towns for r in data['items'])
     target.write_text(json.dumps(data,ensure_ascii=False,indent=1))
 if __name__=='__main__':main()
