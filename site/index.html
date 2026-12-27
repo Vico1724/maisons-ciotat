@@ -4,14 +4,14 @@
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
 <title>Rivage · Maisons à La Ciotat</title>
 <link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="ui.css?v=1">
-<script defer src="leaflet.js"></script><script defer src="app.js?v=1"></script></head>
+<script defer src="leaflet.js"></script><script defer src="app.js?v=27"></script></head>
 <body>
 <header><div class="frame"><div class="logo"><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="currentColor"/><path d="M6 17 18 7l12 10M10 17v4M26 17v4M6 24q3-3 8 0t8 0 8 0M9 29q3-2 6 0t7 0 5 0" fill="none" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>Rivage</div>
 <nav><button data-tab="list" aria-pressed="true"><i data-i="home"></i>Explorer</button><button data-tab="map"><i data-i="map"></i>Carte</button><button data-tab="fav"><i data-i="heart"></i>Favoris <span id="nb"></span></button></nav>
 <button id="sync" class="link"><i data-i="sync"></i><span id="date">Actualisation</span></button></div></header>
 <main class="frame">
 <section id="search"><div><h1 id="heading">La Ciotat & environs</h1><p id="subtitle">Maisons et terrains à bâtir</p></div>
-<div class="price"><div class="row"><label for="slider">Prix maximum</label><button class="link" id="edit" aria-label="Saisir le prix maximum"><span id="amount">500 000 €</span><i data-i="edit"></i></button></div><input id="slider" type="range" min="0" max="500000" value="500000" step="5000"></div></section>
+<div class="price"><div class="row"><label for="slider">Prix maximum</label><button class="link" id="edit" aria-label="Saisir le prix maximum"><span id="amount">600 000 €</span><i data-i="edit"></i></button></div><input id="slider" type="range" min="5000" max="1200000" value="600000" step="5000"></div></section>
 <div class="toolbar"><div class="scroll" id="kinds"><button data-kind="all" aria-pressed="true">Tous</button><button data-kind="home">Maisons</button><button data-kind="new">Neuf</button><button data-kind="land">Terrains</button></div><button id="filters"><i data-i="filter"></i>Filtres <span id="n"></span></button></div>
 <div class="row" id="summary"><b id="total" aria-live="polite">Recherche…</b><label class="sort"><i data-i="sort"></i><select id="sort" aria-label="Trier par"><option value="score">Correspondance</option><option value="price">Prix croissant</option><option value="latest">Ajouts récents</option><option value="area">Surface habitable</option><option value="deal">Écart aux ventes</option></select></label></div>
 <div id="active"></div>
