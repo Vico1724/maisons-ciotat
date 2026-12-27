@@ -5,10 +5,11 @@ const icon=(k,n=19)=>`<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="
 document.querySelectorAll('i').forEach(e=>e.innerHTML=icon(e.dataset.i))
 const cities={'La Ciotat':[43.174,5.606],'Ceyreste':[43.213,5.629],'Saint-Cyr-sur-Mer':[43.181,5.709],'Roquefort-la-Bédoule':[43.248,5.591],'Cassis':[43.216,5.539]}
 const types={house:'Maison',land:'Terrain',project:'Terrain + maison',new:'Maison neuve'}
-const read=(k,b)=>{try{return JSON.parse(localStorage.getItem('rivage.'+k))??b}catch{return b}}
-function save(k,v){try{localStorage.setItem('rivage.'+k,JSON.stringify(v))}catch{}}
+const prefs=window.searchPrefs
+const read=(k,b)=>{try{return JSON.parse(localStorage.getItem('rivage.'+prefs.scope+k))??b}catch{return b}}
+function save(k,v){try{localStorage.setItem('rivage.'+prefs.scope+k,JSON.stringify(v));return true}catch{prefs.notice('Stockage local indisponible');return false}}
 const zero={low:0,cap:600000,flex:false,city:'',area:0,land:0,rooms:0,score:0,deal:false,yard:false,week:false,cut:false,day:false}
-let state={...zero,...read('filters',{})},kind='all',tab='list',fav=new Set(read('fav',[])),db,sales=[],rows=[],map,layer,busy=false,failed=false
+let state={...zero,score:prefs.data.min,...read('filters',{})},kind=read('kind','all'),tab='list',fav=new Set(read('fav',[])),db,sales=[],rows=[],map,layer,busy=false,failed=false
 if(!read('openBudget',false)){
  if(state.cap===500000)state.cap=zero.cap
  save('openBudget',true);save('filters',state)
@@ -48,8 +49,18 @@ function group(){
 }
 function score(r,s){
   const land=r.kind==='land',cap=limit(s)
-  r.points={'Localisation':['Ceyreste','La Ciotat'].includes(r.city)?25:16,'Budget':Math.max(0,Math.round(30-20*r.price/cap)),'Surface':Math.min(25,Math.round(25*(land?r.land/600:r.area/95))),'Extérieur':r.land>=100||r.tags.includes('Jardin')?10:r.land||r.tags.includes('Terrasse')?5:0,'Prix vs ventes':r.gap===null?0:r.gap<=-8?10:r.gap<=5?6:0}
-  if(land){delete r.points['Extérieur'];delete r.points['Prix vs ventes'];r.points['Reste pour construire']=Math.min(20,Math.max(0,Math.round((cap-r.price)/10000)))}
+  const region=prefs.data.city?r.city===prefs.data.city:['Ceyreste','La Ciotat'].includes(r.city)
+  const build=Math.min(1,Math.max(0,(cap-r.price)/200000))
+  const ratios=[region?1:prefs.data.city?0:16/25,Math.max(0,30-20*r.price/cap)/30,land?r.land/600:r.area/95,
+    land?build:r.land>=100||r.tags.includes('Jardin')?1:r.land||r.tags.includes('Terrasse')?.5:0,
+    land?build:r.gap===null?0:r.gap<=-8?1:r.gap<=5?.6:0,
+    r.tags.some(t=>['Stationnement','Garage'].includes(t))?1:0,
+    r.tags.some(t=>t.endsWith(' lots')&&parseInt(t)>=1&&parseInt(t)<=10||t==='Sans copropriété')?1:0]
+  const pts=prefs.contributions(ratios)
+  r.points={}
+  const names=['Secteur','Budget','Surface','Extérieur','Prix face aux ventes','Stationnement','Petite copropriété']
+  names.forEach((name,i)=>{if(prefs.data.weights[i]>0)r.points[name]=pts[i]})
+  if(land){delete r.points['Extérieur'];delete r.points['Prix face aux ventes'];r.points['Reste pour construire']=pts[3]+pts[4]}
   if(r.tags.includes('À rénover'))r.points.Travaux=-12
   if(r.large)r.points['Grande copropriété']=-20
   return r.score=Math.max(0,Object.values(r.points).reduce((a,b)=>a+b,0))
@@ -82,28 +93,34 @@ function render(){
  $('n').textContent=applied.length||''
  $('active').innerHTML=applied.map(k=>`<button data-remove="${k}">${esc(name[k])} ×</button>`).join('')
  if(!db)return
- const rank={price:(a,b)=>a.price-b.price,latest:(a,b)=>b.first.localeCompare(a.first),area:(a,b)=>b.area-a.area,deal:(a,b)=>(a.gap??999)-(b.gap??999),score:(a,b)=>b.score-a.score}
- const list=results(state).sort((a,b)=>Number(over(a))-Number(over(b))||Number(a.seen<db.time.slice(0,10))-Number(b.seen<db.time.slice(0,10))||rank[$('sort').value](a,b)||b.score-a.score)
+ const order=r=>({score:r.score,price:r.price,latest:r.first,area:r.area||null,land:r.land||null,deal:r.gap})
+ const list=results(state).sort((a,b)=>prefs.compare(order(a),order(b))||b.score-a.score||a.price-b.price||a.id.localeCompare(b.id))
  $('total').textContent=list.length+(list.length===1?' résultat':' résultats')
  $('cards').innerHTML=list.map(card).join('')||`<div class="empty"><h2>${tab==='fav'&&!rows.some(isFav)?'Aucun favori visible':'Aucun résultat'}</h2><p>${tab==='fav'?'Touchez le cœur sur une annonce pour la retrouver ici.':'Élargissez vos critères ou consultez les dernières sources.'}</p><button class="primary" id="reset">Tout afficher</button></div>`
  const idx=new Map(list.map(r=>[r.id,r]))
  for(const a of $('cards').querySelectorAll('article'))gallery(a.querySelector('.photo'),idx.get(a.dataset.id))
- if($('reset'))$('reset').onclick=()=>{state={...zero};kind='all';tab='list';commit()}
+ if(tab==='fav'&&list.length<rows.filter(isFav).length){
+  const show=document.createElement('button')
+  show.className='link';show.textContent='Voir tous mes favoris ('+rows.filter(isFav).length+')'
+  show.onclick=()=>{state={...zero,cap:0};kind='all';render()}
+  $('active').prepend(show)
+ }
+ if($('reset'))$('reset').onclick=()=>{state={...zero,cap:0};kind='all';tab='list';commit()}
  if(tab==='map')geo(list)
 }
-function commit(){save('filters',state);render()}
+function commit(){save('filters',state);save('kind',kind);render()}
 $('slider').oninput=e=>{state.cap=+e.target.value;state.low=Math.min(state.low,state.cap);commit()}
-$('sort').onchange=render
+prefs.mount({select:$('sort'),cities:Object.keys(cities),min:()=>state.score,setMin:v=>state.score=v,changed:commit,switchUser:()=>{history.replaceState(null,'',location.pathname+location.search);location.reload()}})
 document.addEventListener('click',e=>{
  const b=e.target.closest('button'),r=e.target.closest('article')
- if(b?.dataset.tab){tab=b.dataset.tab;render();scrollTo(0,0)}
- if(b?.dataset.kind){kind=b.dataset.kind;render()}
+ if(b?.dataset.tab){if(tab==='fav'&&b.dataset.tab!=='fav'){state={...zero,score:prefs.data.min,...read('filters',{})};kind=read('kind','all')}tab=b.dataset.tab;render();scrollTo(0,0)}
+ if(b?.dataset.kind){kind=b.dataset.kind;commit()}
  if(b?.dataset.remove){let k=b.dataset.remove;state[k]=zero[k];commit()}
  if(r){
   const item=rows.find(x=>x.id===r.dataset.id)
   if(b?.classList.contains('heart')){
    if(isFav(item))item.links.forEach(t=>fav.delete(t.id));else fav.add(item.id)
-   save('fav',[...fav]);render()
+   if(save('fav',[...fav]))prefs.notice(isFav(item)?'Ajouté aux favoris':'Retiré des favoris');render()
   }else detail(item)
  }
 })
@@ -116,7 +133,7 @@ function filters(focus){
  const check=(k,l)=>`<label class="check"><input type="checkbox" name="${k}" ${state[k]?'checked':''}>${l}</label>`
  openSheet('Mes critères',`<form id="form"><div class="fields">${number('low','Prix mini (€)',state.low)}${number('cap','Prix maxi (€)',state.cap)}</div>
  <input type="range" id="budget" aria-label="Plafond" min="5000" max="1200000" step="5000" value="${state.cap}"><div class="row"><button class="link" type="button" id="million">1 000 000 €</button><button class="link" type="button" id="unlimited">Tous les prix</button></div><small>Saisissez le montant de votre choix. Prix hors frais et travaux.</small>
- ${check('flex','Inclure les biens à négocier')}<small>Après les biens dans le budget, afficher ceux qui demanderaient au plus 10 % de baisse. Aucune remise garantie.</small>
+ ${check('flex','Inclure les biens à négocier')}<small>Afficher aussi les biens qui demanderaient au plus 10 % de baisse. Aucune remise garantie.</small>
  <h3>Secteur</h3><select name="city" aria-label="Commune"><option value="">Toutes les communes</option>${Object.keys(cities).map(c=>`<option ${c===state.city?'selected':''}>${c}</option>`).join('')}</select>
  <div class="fields">${number('area','Habitable min. (m²)',state.area)}${number('land','Terrain min. (m²)',state.land)}${number('rooms','Pièces min.',state.rooms,50)}${number('score','Score min. (%)',state.score,100)}</div>
  ${check('yard','Jardin ou terrain renseigné')}${check('deal','Au moins 8 % sous la médiane DVF')}${check('cut','Prix en baisse')}${check('day','Ajouts du jour')}${check('week','Ajouts sur 7 jours')}
@@ -168,7 +185,7 @@ function detail(r){
  <small>Ajout le ${date(r.first)} · Vu le ${date(r.seen)} sur ${r.src}</small>
  ${r.links.length>1?'<small>Offres similaires regroupées, doublons possibles.</small>':''}
  ${notes[r.id]?`<div class="box">${notes[r.id]}</div>`:''}
- <details><summary>Détail de la correspondance</summary>${Object.entries(r.points).map(([k,v])=>`<div class="row"><span>${k}</span><b>${v} pts</b></div>`).join('')}<small>Barème sur 100 pour le secteur et ${state.cap?"le plafond de "+euro(state.cap):"le prix le plus élevé du catalogue"}. Ce score ne prédit pas la négociation. Données absentes sans bonus.</small></details>
+ <details><summary>Détail de la correspondance</summary>${Object.entries(r.points).map(([k,v])=>`<div class="row"><span>${k}</span><b>${v} pts</b></div>`).join('')}<small>Vos priorités sur 100 points, avec ${state.cap?"le plafond de "+euro(state.cap):"le prix le plus élevé du catalogue"}. Ce score ne prédit pas la négociation. Données absentes sans bonus.</small></details>
  <h3>${land?'Budget de construction':'Préparer une offre'}</h3>
  ${over(r)?`<p><b>${discount(r)}</b> pour atteindre le plafond, hors frais.</p>`:''}<p>${lever}</p>
  <div class="box"><div class="row"><label for="discount">Baisse simulée</label><b id="pct"></b></div><input id="discount" type="range" min="0" max="15" step="0.5" value="0">${number('extra',land?'Construction, frais et raccordements (€)':'Frais, travaux et suppléments (€)',0,9999999)}<div id="calc"></div><small>Simulation libre. Les coûts non saisis sont exclus. Aucune remise n’est garantie.</small></div>
