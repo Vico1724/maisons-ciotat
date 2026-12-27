@@ -1,0 +1,616 @@
+{
+ "time": "2026-12-27T11:44+01:00",
+ "start": "2026-12-27",
+ "status": {
+  "Orpi": 5,
+  "iad": 5,
+  "LeSiteImmo": 5,
+  "Terrain Construction": 5,
+  "SeLoger": 0,
+  "Century 21": 1
+ },
+ "items": [
+  {
+   "id": "61ba9e80694d4d",
+   "city": "Ceyreste",
+   "price": 219000,
+   "area": 41.0,
+   "land": 0.0,
+   "rooms": 2,
+   "kind": "house",
+   "tags": [],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t2-ceyreste-13600-d1db7d72-53e8-4648-9b20-37035a621270/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--dde7449e-79c4-4709-be97-69ebf3d385a4.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=6e3ed410830be7f72353ebd4ae7ef196f92cef13",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     219000
+    ]
+   ]
+  },
+  {
+   "id": "500b13920899a5",
+   "city": "Ceyreste",
+   "price": 360000,
+   "area": 58.0,
+   "land": 872.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "À rénover"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-ceyreste-13600-2026deb4-9e45-43ea-86bb-833fddb57ca7/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--26f50602-edcb-463a-a346-465bab1b342a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4160883e328380e482d017817450bda30638fedf",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     360000
+    ]
+   ]
+  },
+  {
+   "id": "d9975c1304d08a",
+   "city": "Roquefort-la-Bédoule",
+   "price": 495000,
+   "area": 140.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-roquefort-la-bedoule-13830-cbe4bebd-ba96-4040-90c4-e56bf3a7f645/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--648e95d7-59ee-4406-b2ae-561065c50041.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=1cf8368eedc32c416bd626e9ffd051896bf0fe51",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     495000
+    ]
+   ]
+  },
+  {
+   "id": "55af6c54092f84",
+   "city": "La Ciotat",
+   "price": 290000,
+   "area": 106.0,
+   "land": 185.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "À rénover"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-c7c58f12-d997-4757-a1c0-ac3dafe71d29/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--3331eeb3-2b25-4e68-88e3-fa14c3ff7c29.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e8bf11b5c6a4d153d621d42549ecafcaee7821a0",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     290000
+    ]
+   ]
+  },
+  {
+   "id": "81094d8afa90df",
+   "city": "La Ciotat",
+   "price": 399000,
+   "area": 94.0,
+   "land": 140.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "5 lots",
+    "Jardin"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-07fc420f-0ade-40ce-a0dd-45bd52107027/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--9d8b76a4-793e-4531-b867-2828868aecb1.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4a5de0bb0185fa3025e451ae6d6426930d3816c8",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     399000
+    ]
+   ]
+  },
+  {
+   "id": "6fc4408bec982c",
+   "city": "La Ciotat",
+   "price": 419000,
+   "area": 102.9,
+   "land": 0.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "5 lots",
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t3-la-ciotat-13600-e44972a4-4c20-4475-aba9-025ba0b9fc47/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--0ad91ddb-7007-448a-9304-7dd4a252ccd0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=0989e34d5aa9f290d1da951dbc916f4f429a3fed",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     419000
+    ]
+   ]
+  },
+  {
+   "id": "7050a84a5ff7c1",
+   "city": "La Ciotat",
+   "price": 447000,
+   "area": 128,
+   "land": 0.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Copropriété",
+    "Surface à vérifier",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t6-la-ciotat-13600-a6ece5cd-34e7-4225-befc-2d04d3dc3044/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--71e39523-1736-481d-a7ea-16602d1dc3a0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=102a1a0c5fc2b90b7a2246ea8d8dec25384a29c8",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     447000
+    ]
+   ]
+  },
+  {
+   "id": "24f516fdf16d67",
+   "city": "La Ciotat",
+   "price": 235000,
+   "area": 25,
+   "land": 0.0,
+   "rooms": 2,
+   "kind": "house",
+   "tags": [
+    "201 lots",
+    "Surface Carrez"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-2-pieces-la-ciotat-40m2/r2166780",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-1.jpg?ts=202611241123&format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     235000
+    ]
+   ]
+  },
+  {
+   "id": "a9d9f7d1cab47a",
+   "city": "La Ciotat",
+   "price": 375000,
+   "area": 75.0,
+   "land": 11.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "3 lots",
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-75m2/r2150445",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed38ef8d0bd987f8f529b4bd6f.png?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     375000
+    ]
+   ]
+  },
+  {
+   "id": "95a1a446d51d09",
+   "city": "La Ciotat",
+   "price": 290000,
+   "area": 106.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "À rénover",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-la-ciotat-106m2/r2150581",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/08/14/0198a8d9bed0d18afc4d816202e49820.jpg?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     290000
+    ]
+   ]
+  },
+  {
+   "id": "12bb540d101ee2",
+   "city": "La Ciotat",
+   "price": 416000,
+   "area": 42,
+   "land": 0.0,
+   "rooms": 2,
+   "kind": "house",
+   "tags": [
+    "30 lots",
+    "Surface Carrez",
+    "Jardin"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-2-pieces-la-ciotat-52m2/r2116695",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-1.jpg?ts=202610221123&format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     416000
+    ]
+   ]
+  },
+  {
+   "id": "79f055a0ba59a0",
+   "city": "La Ciotat",
+   "price": 380000,
+   "area": 61.0,
+   "land": 478.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "Rafraîchissement",
+    "Plain-pied",
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-la-ciotat-61m2/r2088726",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba9d9391a2bf6dd6d7e297de9be.jpg?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     380000
+    ]
+   ]
+  },
+  {
+   "id": "c1c8423d01a2b7",
+   "city": "La Ciotat",
+   "price": 310000,
+   "area": 49.0,
+   "land": 200.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "99 lots",
+    "Jardin",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-la-ciotat-49m2/r2044209",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7cf99c52824125f87089634aff5.jpg?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     310000
+    ]
+   ]
+  },
+  {
+   "id": "a68dc4874fbb88",
+   "city": "Ceyreste",
+   "price": 389000,
+   "area": 80.0,
+   "land": 20.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-ceyreste-80m2/r1893757",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c8978f6784bb6158cda3ddc9e.jpg?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     389000
+    ]
+   ]
+  },
+  {
+   "id": "3e00f2e5ab482f",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 492000,
+   "area": 92.0,
+   "land": 355.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-saint-cyr-sur-mer-92m2/r2125318",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d402d507ecb00301f25c4fae252e.png?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     492000
+    ]
+   ]
+  },
+  {
+   "id": "23a5addfcb5ebb",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 450000,
+   "area": 72.0,
+   "land": 741.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "35 lots",
+    "Jardin",
+    "Terrasse",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-saint-cyr-sur-mer-72m2/r2065799",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/24/01a16e5c938ef01cd3a706b8be782c8e.png?format=auto&width=600",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     450000
+    ]
+   ]
+  },
+  {
+   "id": "356ef31acc6167",
+   "city": "La Ciotat",
+   "price": 468000,
+   "area": 74.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "40 lots",
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Plain-pied"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-ciotat-13600/34348850",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34348850/x6b1ddd3457aff?w=768&h=576&q=70",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     468000
+    ]
+   ]
+  },
+  {
+   "id": "11dad48c43433a",
+   "city": "Ceyreste",
+   "price": 336000,
+   "area": 60.0,
+   "land": 0.0,
+   "rooms": 2,
+   "kind": "house",
+   "tags": [
+    "À rénover",
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Plain-pied"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-2pieces/ceyreste-13600/31109313",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/31109313/x6870932cb2731?w=768&h=576&q=70",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     336000
+    ]
+   ]
+  },
+  {
+   "id": "339246209a6fb4",
+   "city": "La Ciotat",
+   "price": 490000,
+   "area": 0,
+   "land": 340.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Libre constructeur"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/la-ciotat-13600/256894032",
+   "photo": "https://files.lalliance.fr/ubiflow/363ef96f1c2fc3b1b9d0fc465a97be6cceb561df.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     490000
+    ]
+   ]
+  },
+  {
+   "id": "96a8d45d8b774e",
+   "city": "Ceyreste",
+   "price": 360000,
+   "area": 0,
+   "land": 872.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/ceyreste-13600/349944689",
+   "photo": "https://files.lalliance.fr/entities/daa96cf6cb5b871bbbabad745135a3cbf97717b8.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     360000
+    ]
+   ]
+  },
+  {
+   "id": "6ea9e20fc965b2",
+   "city": "Roquefort-la-Bédoule",
+   "price": 270000,
+   "area": 0,
+   "land": 526.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155163",
+   "photo": "https://files.lalliance.fr/entities/aa8cc95c8dfddfc1feb3031ce3c3781f8ecceeb9.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     270000
+    ]
+   ]
+  },
+  {
+   "id": "8a6b1ef3a46e85",
+   "city": "Roquefort-la-Bédoule",
+   "price": 270000,
+   "area": 0,
+   "land": 526.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155165",
+   "photo": "https://files.lalliance.fr/entities/a2eab99cc658f31aa4b77bafcd3a69bfca8ece69.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     270000
+    ]
+   ]
+  },
+  {
+   "id": "0b42a86d84beab",
+   "city": "Roquefort-la-Bédoule",
+   "price": 499000,
+   "area": 90.0,
+   "land": 526.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Plain-pied"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155166",
+   "photo": "https://files.lalliance.fr/entities/3c12d11e4cce7f3d6b7f743eb7659183370cdbe9.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     499000
+    ]
+   ]
+  },
+  {
+   "id": "748eed00621971",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 419000,
+   "area": 0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118275",
+   "photo": "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     419000
+    ]
+   ]
+  },
+  {
+   "id": "bc76bb964e9a4d",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 480000,
+   "area": 0,
+   "land": 2000.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118286",
+   "photo": "",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     480000
+    ]
+   ]
+  }
+ ]
+}
