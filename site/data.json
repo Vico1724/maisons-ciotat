@@ -1,5 +1,5 @@
 {
- "time": "2026-12-27T11:57+01:00",
+ "time": "2026-12-27T12:28+01:00",
  "start": "2026-12-27",
  "status": {
   "Orpi": 5,
@@ -10,6 +10,476 @@
   "Century 21": 1
  },
  "items": [
+  {
+   "id": "18240ba6b328ef",
+   "city": "La Ciotat",
+   "price": 625000,
+   "area": 110.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-1b7ec00d-edd5-419e-9163-6784087925e7/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--102250d4-3095-4aa0-9b17-d98b1ed9d13b.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=210d75e68780f97aaa8e65d16da874766f11f5fe",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--102250d4-3095-4aa0-9b17-d98b1ed9d13b.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=210d75e68780f97aaa8e65d16da874766f11f5fe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--50584bdf-4818-48d0-9143-7f5b7311a58f.jpg?p=default&ci_url_encoded=1&ci_sign=9116389f5a6ae70dbeef4b8a6fa1daa03de17de5",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--86c29552-3259-4de7-890f-34e9656f1722.jpg?p=default&ci_url_encoded=1&ci_sign=c7568534a8e1a2cbad0a8cf2248c3465c3c341a8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--726a3a63-a4fa-46c4-ae81-ebbef51d0e30.jpg?p=default&ci_url_encoded=1&ci_sign=3fff2e771a20c078917c59f05ada047855ba544c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--94698d04-0abc-4761-bff1-34f20e6f4b4c.jpg?p=default&ci_url_encoded=1&ci_sign=c7c2081fc7cced542873a6b96bff45962d103320",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--f41c5fb1-d826-4d49-859d-cb9c10c624f4.jpg?p=default&ci_url_encoded=1&ci_sign=c30c54856623a6cd1b4e5c576dd570db4c6db555",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--9e50da2f-7608-4e8e-8f6b-8156f7c916f3.jpg?p=default&ci_url_encoded=1&ci_sign=eaf5e2c248cb357a25f5a0a5e2489b369ce5855d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--7749ace2-73c1-4174-93eb-f396d328faa0.jpg?p=default&ci_url_encoded=1&ci_sign=10a880849e4b39c363150a4b79121cc9bd183b07",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--a7fcd8ca-b9b7-4dd7-a556-decec4908fb8.jpg?p=default&ci_url_encoded=1&ci_sign=c1a90f9c9933e0f10d238df6e4b1263ba4110d84",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--df828d34-e363-4350-81f9-eca507b2138f.jpg?p=default&ci_url_encoded=1&ci_sign=c8543a94c79df3aef3dd243d78da21ff41b50964",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/1b7ec00d-edd5-419e-9163-6784087925e7--84c11fc0-a2fe-4565-9433-9db3c08bcf76.jpg?p=default&ci_url_encoded=1&ci_sign=bfe219762513b06ec84cc4537d363f8037b5ba3c"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     625000
+    ]
+   ]
+  },
+  {
+   "id": "0982d1f0fd7973",
+   "city": "La Ciotat",
+   "price": 835000,
+   "area": 120.8,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-0fdd3dc2-511a-4480-9a11-2a42db22d78f/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/0fdd3dc2-511a-4480-9a11-2a42db22d78f--b8bb6e40-6480-405a-8b78-cfee2e08ba3a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4355b31c062290cc4c7f60cd9fc41737aa6cce1e",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/0fdd3dc2-511a-4480-9a11-2a42db22d78f--b8bb6e40-6480-405a-8b78-cfee2e08ba3a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4355b31c062290cc4c7f60cd9fc41737aa6cce1e"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     835000
+    ]
+   ]
+  },
+  {
+   "id": "e3cc76d975a037",
+   "city": "La Ciotat",
+   "price": 1374000,
+   "area": 145.1,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-la-ciotat-13600-199a82ed-d1dc-44b6-86b1-85932b965afd/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/199a82ed-d1dc-44b6-86b1-85932b965afd--04a0eb8c-93eb-4a8f-9876-d26e526636e0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=bca3b1f6af03bff39a8e04a2e773b1d00e8b6642",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/199a82ed-d1dc-44b6-86b1-85932b965afd--04a0eb8c-93eb-4a8f-9876-d26e526636e0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=bca3b1f6af03bff39a8e04a2e773b1d00e8b6642"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1374000
+    ]
+   ]
+  },
+  {
+   "id": "1cb00020b71c3b",
+   "city": "La Ciotat",
+   "price": 715000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-4e16a150-4aed-46b0-b23f-7b0b93c98e0d/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/4e16a150-4aed-46b0-b23f-7b0b93c98e0d--c2731264-3d77-401d-9d9d-f4e9b31902e0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=df39929eccaba36476d42ecf7aa77716135b12de",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/4e16a150-4aed-46b0-b23f-7b0b93c98e0d--c2731264-3d77-401d-9d9d-f4e9b31902e0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=df39929eccaba36476d42ecf7aa77716135b12de",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/4e16a150-4aed-46b0-b23f-7b0b93c98e0d--39af8a74-5c0d-4788-8181-2b9536c23b20.jpg?p=default&ci_url_encoded=1&ci_sign=da8fdcc2184c0133a58415ba4ea660abb2480f67",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/4e16a150-4aed-46b0-b23f-7b0b93c98e0d--96e9b11b-5a15-4ad4-929b-24eac83016bc.jpg?p=default&ci_url_encoded=1&ci_sign=1efd133219667aa4f0155464d160054573055041",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/4e16a150-4aed-46b0-b23f-7b0b93c98e0d--66d35e45-1494-468d-aaf0-d2cc56043b7d.jpg?p=default&ci_url_encoded=1&ci_sign=2c458cac2499df72ef4af7504a678c243f30d989"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     715000
+    ]
+   ]
+  },
+  {
+   "id": "99f32553ec2c06",
+   "city": "La Ciotat",
+   "price": 805000,
+   "area": 119.3,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-8ea67b75-b82e-403b-b859-10b01422ffd4/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8ea67b75-b82e-403b-b859-10b01422ffd4--b82ae7f3-6eef-40f8-b616-917b0cba3cf8.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3814e430082c0ae7f6d7f207c1d2a872bd77b6b1",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8ea67b75-b82e-403b-b859-10b01422ffd4--b82ae7f3-6eef-40f8-b616-917b0cba3cf8.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3814e430082c0ae7f6d7f207c1d2a872bd77b6b1",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8ea67b75-b82e-403b-b859-10b01422ffd4--beda57c8-f374-4ec7-a6a4-35fd1837f80a.jpg?p=default&ci_url_encoded=1&ci_sign=b211b7143ac70947cba45af580cf33681d172432",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8ea67b75-b82e-403b-b859-10b01422ffd4--8c0e0803-2ba0-47b7-b219-39f5cba5b374.jpg?p=default&ci_url_encoded=1&ci_sign=93f2e25e4cabade6f9dbf4cd2aafd674edf39e84",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/8ea67b75-b82e-403b-b859-10b01422ffd4--739b1804-9011-4763-8444-32ac9bd9da5b.jpg?p=default&ci_url_encoded=1&ci_sign=6050f68f95cebb369a4891d2476a0b59f718779d"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     805000
+    ]
+   ]
+  },
+  {
+   "id": "b082dd117d1846",
+   "city": "La Ciotat",
+   "price": 805000,
+   "area": 120.8,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-af25e879-2912-47a8-a736-ad2ead2dd35c/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/af25e879-2912-47a8-a736-ad2ead2dd35c--11c7476a-222c-4cf7-ae50-a840a855af51.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7392c1a72f57b465676d6fa9968a30c5b650a801",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/af25e879-2912-47a8-a736-ad2ead2dd35c--11c7476a-222c-4cf7-ae50-a840a855af51.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7392c1a72f57b465676d6fa9968a30c5b650a801",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/af25e879-2912-47a8-a736-ad2ead2dd35c--7f8e9967-1fe2-4a4f-a952-0eb339edab00.jpg?p=default&ci_url_encoded=1&ci_sign=2d54aff03e3ab68c59c2efe974b4b97602a9ea0d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/af25e879-2912-47a8-a736-ad2ead2dd35c--ccaf51c8-4dd9-4c0c-87bf-85968be131c9.jpg?p=default&ci_url_encoded=1&ci_sign=e786ef0cfdceb7645b71cd86ddd6d65acccd806d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/af25e879-2912-47a8-a736-ad2ead2dd35c--ca017b6b-93ea-4fe1-8394-c99dc8884f93.jpg?p=default&ci_url_encoded=1&ci_sign=46e042d831a41895552165786025235df4b93d11"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     805000
+    ]
+   ]
+  },
+  {
+   "id": "84624d30596d8e",
+   "city": "La Ciotat",
+   "price": 659000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-bf087ebe-7e2f-4d51-abc8-1a694a67d1a2/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--98a054e0-2ace-46fd-bd29-9aefd7f524fc.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7a55cae98fc82eacb78c02c5ea6a1f6c13c16921",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--98a054e0-2ace-46fd-bd29-9aefd7f524fc.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7a55cae98fc82eacb78c02c5ea6a1f6c13c16921",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--bb4af732-7c7a-4973-b998-995a5ee84582.jpg?p=default&ci_url_encoded=1&ci_sign=f1497cea16a5458778b80d2c35062562e9876441",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--06c700ee-e311-45ce-a88d-18b0f98c0313.jpg?p=default&ci_url_encoded=1&ci_sign=db584117e26d26086567190364e49ee20b8dcb87",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--ef4fc865-5d83-48ca-8aee-0a13ba7e41f5.jpg?p=default&ci_url_encoded=1&ci_sign=3cd81a5d4061a7955bbda1c9c1f87491876e87af",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bf087ebe-7e2f-4d51-abc8-1a694a67d1a2--9799fe0d-cdeb-4a51-bcf1-e95c0654873b.jpg?p=default&ci_url_encoded=1&ci_sign=5045b2cc48a233e25893f763cb36b850c550dbd5"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     659000
+    ]
+   ]
+  },
+  {
+   "id": "00fd74201cb627",
+   "city": "La Ciotat",
+   "price": 699000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-d6bc5505-ca04-43ed-82da-09eb365c4f50/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d6bc5505-ca04-43ed-82da-09eb365c4f50--28413a7f-12ff-4bb7-88a4-9f282cec8f0c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=03c9664607ea02ef7a7f7d3057c47f2c23583977",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d6bc5505-ca04-43ed-82da-09eb365c4f50--28413a7f-12ff-4bb7-88a4-9f282cec8f0c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=03c9664607ea02ef7a7f7d3057c47f2c23583977",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d6bc5505-ca04-43ed-82da-09eb365c4f50--ee5316c0-9834-435d-9530-6cfb428871d5.jpg?p=default&ci_url_encoded=1&ci_sign=452c7991324b475dc4a4a749abd901138faccbb6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d6bc5505-ca04-43ed-82da-09eb365c4f50--360ef1c8-feaa-4dc7-9a7d-c8081ec2c457.jpg?p=default&ci_url_encoded=1&ci_sign=ff2c26345580fca04f42d57b450595d234ea06e9",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d6bc5505-ca04-43ed-82da-09eb365c4f50--e8d1ad7b-8ae3-451c-9c7f-1e39c07a531d.jpg?p=default&ci_url_encoded=1&ci_sign=93e9da46323b5aebad61a2ab31615adf7dd98703"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     699000
+    ]
+   ]
+  },
+  {
+   "id": "992992a2e0c969",
+   "city": "La Ciotat",
+   "price": 669000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-f3ca99bd-9768-42c7-a0dd-c5fdab78fd50/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f3ca99bd-9768-42c7-a0dd-c5fdab78fd50--63e95181-209c-4236-a929-4d3accf4de6f.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=d85ac9a20d7c686906c24647a53f1016694e33bb",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f3ca99bd-9768-42c7-a0dd-c5fdab78fd50--63e95181-209c-4236-a929-4d3accf4de6f.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=d85ac9a20d7c686906c24647a53f1016694e33bb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f3ca99bd-9768-42c7-a0dd-c5fdab78fd50--7c95293e-2906-4c9e-ba88-a8e74d911cbf.jpg?p=default&ci_url_encoded=1&ci_sign=985283d307ca6478fb7837661c56b769a5aec99f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f3ca99bd-9768-42c7-a0dd-c5fdab78fd50--b305c0aa-ddef-4091-bc4f-f9a849b683ea.jpg?p=default&ci_url_encoded=1&ci_sign=8da0cc1687bd89e5ed15a20eb6df0c732edf3896",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f3ca99bd-9768-42c7-a0dd-c5fdab78fd50--518725ac-f8cf-4100-8120-383a52907152.jpg?p=default&ci_url_encoded=1&ci_sign=64ed8b8fd4d0f7155766cadfdeb7007d57c0f78b"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     669000
+    ]
+   ]
+  },
+  {
+   "id": "d8899d0f0b2c79",
+   "city": "La Ciotat",
+   "price": 1320000,
+   "area": 144.4,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-f460e2da-b01b-4b82-86b0-55c86d00cb41/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f460e2da-b01b-4b82-86b0-55c86d00cb41--2b9bd037-ee1e-4deb-895f-2c97c2637402.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=d6b664d2fdc6912a6c40aafd29671d1d594da1e2",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f460e2da-b01b-4b82-86b0-55c86d00cb41--2b9bd037-ee1e-4deb-895f-2c97c2637402.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=d6b664d2fdc6912a6c40aafd29671d1d594da1e2"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1320000
+    ]
+   ]
+  },
+  {
+   "id": "48669d2daf11ad",
+   "city": "La Ciotat",
+   "price": 695000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-f7417e2a-79e2-42bd-8169-11bbf2a83d37/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f7417e2a-79e2-42bd-8169-11bbf2a83d37--711fa888-95f8-4c4f-8f59-845fdaf4fdaa.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=1ba88dcc92be18b3e23ffd173244245f0b356ff2",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f7417e2a-79e2-42bd-8169-11bbf2a83d37--711fa888-95f8-4c4f-8f59-845fdaf4fdaa.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=1ba88dcc92be18b3e23ffd173244245f0b356ff2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f7417e2a-79e2-42bd-8169-11bbf2a83d37--f58e4156-8eb1-4d6e-b862-511215de94b4.jpg?p=default&ci_url_encoded=1&ci_sign=5c4383e74682a2555382dbf0bea925dbba2daa6f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f7417e2a-79e2-42bd-8169-11bbf2a83d37--c875339b-b743-4e1c-bfb3-e399dde2571c.jpg?p=default&ci_url_encoded=1&ci_sign=5c481f9eef38a404ee147e24a16ea6db987c7ebe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f7417e2a-79e2-42bd-8169-11bbf2a83d37--81664ff3-bc87-423a-b422-b26add4e53cc.jpg?p=default&ci_url_encoded=1&ci_sign=70360bcfd028e6d8170b861577c5c5684adddbdf"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     695000
+    ]
+   ]
+  },
+  {
+   "id": "6c9825d93a3bcd",
+   "city": "La Ciotat",
+   "price": 665000,
+   "area": 92.9,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-fdcc41d3-d029-498a-9738-71c8e7f1f0cc/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fdcc41d3-d029-498a-9738-71c8e7f1f0cc--2b46cbaf-16bc-47b4-abd6-27251d69864d.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=84e242b62e76a7d04c0f8ebdc34105f865d0cb77",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fdcc41d3-d029-498a-9738-71c8e7f1f0cc--2b46cbaf-16bc-47b4-abd6-27251d69864d.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=84e242b62e76a7d04c0f8ebdc34105f865d0cb77",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fdcc41d3-d029-498a-9738-71c8e7f1f0cc--94bb72ab-23fc-4f69-9025-41927ed8bcbc.jpg?p=default&ci_url_encoded=1&ci_sign=1ed998969fa6206ff54d29e1a73c70e42e138281",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fdcc41d3-d029-498a-9738-71c8e7f1f0cc--cc789f5e-0077-4667-be46-0966dbdf69a3.jpg?p=default&ci_url_encoded=1&ci_sign=5ecf6ecc2965c2a0dbbb140b5b7aeb86f164a56e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fdcc41d3-d029-498a-9738-71c8e7f1f0cc--a95472c5-2d6c-4ad1-8ddb-47323579bc0b.jpg?p=default&ci_url_encoded=1&ci_sign=4a8d7dfaaa0b7307ee385eb94b81483e0c728ec2"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     665000
+    ]
+   ]
+  },
+  {
+   "id": "7f24172ea2400a",
+   "city": "La Ciotat",
+   "price": 1320000,
+   "area": 144.4,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-fefc0813-c53c-42fb-957b-44f0ce918b8f/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fefc0813-c53c-42fb-957b-44f0ce918b8f--2edbdeca-1a04-45d9-ac07-c8c745cceab6.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=09e58c824d6b9909e8b25fdec60aa8f1a95f2324",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/fefc0813-c53c-42fb-957b-44f0ce918b8f--2edbdeca-1a04-45d9-ac07-c8c745cceab6.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=09e58c824d6b9909e8b25fdec60aa8f1a95f2324"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1320000
+    ]
+   ]
+  },
+  {
+   "id": "ba0290b166c398",
+   "city": "La Ciotat",
+   "price": 684000,
+   "area": 205.1,
+   "land": 0.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t6-la-ciotat-13600-735a0781-fe53-4f6f-aeaf-14329d065c2c/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--a5f71b96-3f00-42e1-b9f8-92fff57142e4.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=a6042eb3d750a91273b10d2995f910927089510d",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--a5f71b96-3f00-42e1-b9f8-92fff57142e4.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=a6042eb3d750a91273b10d2995f910927089510d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--68860090-00aa-4790-90a5-07ddaf087e0b.jpg?p=default&ci_url_encoded=1&ci_sign=fef5a2b0a97af3c0577cdb60daa2f82e8a022441",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--fddb3912-05ff-4301-85ff-43046d211b6d.jpg?p=default&ci_url_encoded=1&ci_sign=d4b6ca9af8c5e35e26bd9711a570c3e4f9c7ad9d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--5323c71d-f4a4-4e92-a150-13f8f24e569d.jpg?p=default&ci_url_encoded=1&ci_sign=92055c6bba5dab5f6c7bc794f700368d23f28822",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--fd38aab9-90e8-44cf-ab67-d605b5f2881b.jpg?p=default&ci_url_encoded=1&ci_sign=25ef0e1e27c8d2cc73cc91740672746ef09bbd0c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--b756fd95-f7a7-403c-bad1-80f6b2a3f771.jpg?p=default&ci_url_encoded=1&ci_sign=c987709d93a3b859e958c8d31808357b1f7b8f98",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--cabbc3c0-9a06-4c3b-abfa-fc3ff5bcec82.jpg?p=default&ci_url_encoded=1&ci_sign=bb71d17ec356f08db9a40a484c545ca3774404fe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--d3afe70b-8b29-41d7-a5d5-c91ab79543bb.jpg?p=default&ci_url_encoded=1&ci_sign=06c345b969d992b194a8f526d9193362552ab587",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--ef585cdc-cf6d-44e1-909d-6f4296260b0d.jpg?p=default&ci_url_encoded=1&ci_sign=db594e9ec8aa14313dc1315ec83bfed9e83e5904",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--6376ce65-e93b-42ad-a896-4991fd98f115.jpg?p=default&ci_url_encoded=1&ci_sign=f92b3407bd9f7c5ce0b7cee459909f4266607ac7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--eacc7abc-df7d-400d-9825-75e7a49e730c.jpg?p=default&ci_url_encoded=1&ci_sign=6f70051413d2167a07cc5ddf0002c9f99fc88cab",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--0c04d1d0-b709-4850-8843-76024b22f358.jpg?p=default&ci_url_encoded=1&ci_sign=46bc4fd89c5f55150d80d45f60bf69550727ba30",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--ff86cc6d-315e-4346-9d0c-93096b41c4a6.jpg?p=default&ci_url_encoded=1&ci_sign=7c360660c078af4d94350603ca486e7dae341ff4",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--a50c51ad-5354-4c21-a91c-c37bf03962ee.jpg?p=default&ci_url_encoded=1&ci_sign=868d648516479099899b7bb577bf953c9d79a12f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--9d4c47b8-d990-4a40-a575-7a24737c7e7d.jpg?p=default&ci_url_encoded=1&ci_sign=132b65b4c4a0e45ec1e7eab9e1a7cb384dce7deb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--f10e7582-150d-4e80-beda-1700af029e11.jpg?p=default&ci_url_encoded=1&ci_sign=8772446940d3608d1ede21285525a73b1037fba6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--f9af4cbd-0b30-4811-8de4-529e7bd7e7b5.jpg?p=default&ci_url_encoded=1&ci_sign=e0d1772b0183585058990e6639f109e30c2c481c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/735a0781-fe53-4f6f-aeaf-14329d065c2c--de12d8f0-5b39-405e-ad19-b775e6a3934a.jpg?p=default&ci_url_encoded=1&ci_sign=21260377f41d00aed7f85769109c9c3bccdf1056"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     684000
+    ]
+   ]
+  },
+  {
+   "id": "4279d94ae34f5b",
+   "city": "La Ciotat",
+   "price": 1690000,
+   "area": 319.0,
+   "land": 0.0,
+   "rooms": 8,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t8-la-ciotat-13600-a436c009-f58b-4234-95b1-ece7a54da6be/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a436c009-f58b-4234-95b1-ece7a54da6be--ff5e873b-e1c1-4330-b2f5-a2e91dcf6058.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=f09167c8f3f56492e21277c54c5fc5c1eae626d4",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a436c009-f58b-4234-95b1-ece7a54da6be--ff5e873b-e1c1-4330-b2f5-a2e91dcf6058.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=f09167c8f3f56492e21277c54c5fc5c1eae626d4"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1690000
+    ]
+   ]
+  },
   {
    "id": "61ba9e80694d4d",
    "city": "Ceyreste",
@@ -22,12 +492,79 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t2-ceyreste-13600-d1db7d72-53e8-4648-9b20-37035a621270/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--dde7449e-79c4-4709-be97-69ebf3d385a4.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=6e3ed410830be7f72353ebd4ae7ef196f92cef13",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--dde7449e-79c4-4709-be97-69ebf3d385a4.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=6e3ed410830be7f72353ebd4ae7ef196f92cef13",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--ce52af52-d0a9-4656-92a1-aec0157c6776.jpg?p=default&ci_url_encoded=1&ci_sign=b3b7d8470080529f19e5e71bbe47f9faeb0070ef",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--d5d4765b-a6cc-4ce3-bd41-01ecf3088cbb.jpg?p=default&ci_url_encoded=1&ci_sign=b9898980450abb414540c54b83a01cf3b46e5a69",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--cfdcfabf-f136-48d7-b43e-425ae951add4.jpg?p=default&ci_url_encoded=1&ci_sign=f76202ef5ebba4a5a4b2428bba47a4535bd006b3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--6792c97a-83c0-41f4-9396-50455b9d4236.jpg?p=default&ci_url_encoded=1&ci_sign=de4ef40c17336c9af17567b5ca7088c1cb38ae8d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--61c46e1f-e243-4c55-b1e3-1793fbbfdd60.jpg?p=default&ci_url_encoded=1&ci_sign=55128e3172ba3304e7f36507976ec62be1025e5b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--b6af5ed4-4bd7-432c-9575-b27eda8d787c.jpg?p=default&ci_url_encoded=1&ci_sign=f0572f8a254fe2b270735cf0232eeb1fc982d02c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--8217a689-ac07-4cdd-8fe2-3d37575604d7.jpg?p=default&ci_url_encoded=1&ci_sign=4f8eedd449bcd8096878b5b9266a7155742d67eb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--607c8a8e-487d-4915-be1b-d9bb768d12b5.jpg?p=default&ci_url_encoded=1&ci_sign=fc22d9b504f528aac304919ddfcc694e8d657348",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--28e48f23-5de8-4c21-8da1-e495355ea225.jpg?p=default&ci_url_encoded=1&ci_sign=0fcca93ce5f9d86c30230476c062f207dc5327dc",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d1db7d72-53e8-4648-9b20-37035a621270--859d81b3-61cd-4e29-8daf-a2df1a7283d2.jpg?p=default&ci_url_encoded=1&ci_sign=3a1bd71685a9da785424843c68b81272ad167941"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      219000
+    ]
+   ]
+  },
+  {
+   "id": "92fd7098d58de4",
+   "city": "Cassis",
+   "price": 1499000,
+   "area": 250.4,
+   "land": 0.0,
+   "rooms": 12,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t12-cassis-13260-d748ec76-f7f2-462f-b3e5-6a91d4d4937b/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d748ec76-f7f2-462f-b3e5-6a91d4d4937b--691fdf25-6c02-4c01-88e7-d07b27fa36e8.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=003848861d9efc45761f97a5650eec4db500d17e",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/d748ec76-f7f2-462f-b3e5-6a91d4d4937b--691fdf25-6c02-4c01-88e7-d07b27fa36e8.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=003848861d9efc45761f97a5650eec4db500d17e"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1499000
+    ]
+   ]
+  },
+  {
+   "id": "bb88a6be049945",
+   "city": "Cassis",
+   "price": 1990000,
+   "area": 266.0,
+   "land": 1025.0,
+   "rooms": 11,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t11-cassis-13260-792f116f-ac3a-4043-8f8f-aa4a8a8fdd3b/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/792f116f-ac3a-4043-8f8f-aa4a8a8fdd3b--976bc48b-177c-4c3e-afbe-8d0f53c77855.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=651b7ac507f02fb0fb7d78a92c0a9e30fdb50162",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/792f116f-ac3a-4043-8f8f-aa4a8a8fdd3b--976bc48b-177c-4c3e-afbe-8d0f53c77855.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=651b7ac507f02fb0fb7d78a92c0a9e30fdb50162"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1990000
     ]
    ]
   },
@@ -47,12 +584,197 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t4-ceyreste-13600-2026deb4-9e45-43ea-86bb-833fddb57ca7/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--26f50602-edcb-463a-a346-465bab1b342a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4160883e328380e482d017817450bda30638fedf",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--26f50602-edcb-463a-a346-465bab1b342a.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4160883e328380e482d017817450bda30638fedf",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--cd90389c-7a06-45ab-84d9-53b0441fc6c7.jpg?p=default&ci_url_encoded=1&ci_sign=625341ce849a4d86e0699c8ec959980c90c09fb2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--40950674-8cbb-420c-8490-7063ee898a36.jpg?p=default&ci_url_encoded=1&ci_sign=b0944b0aa89d8f5fae0abdbc80eed4e78e4747d9",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--1486ca53-805e-44f4-b3d1-8f17dbd6b374.jpg?p=default&ci_url_encoded=1&ci_sign=5284a526a21915c4e74e97d6cb8eb183c65781b0",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--f9a67553-6e68-4a30-af85-a1d06d92fab8.jpg?p=default&ci_url_encoded=1&ci_sign=c130a8c403b19e53b11190728b07daef8b73646e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--4d29f379-aa14-4118-91f5-b317ea147734.jpg?p=default&ci_url_encoded=1&ci_sign=fe6096075b0e58ef01e9eeaf1584cf4b82144dd2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--29949dee-15fe-4b99-b60e-4898637a8c7a.jpg?p=default&ci_url_encoded=1&ci_sign=621d2dfa769bb2234307db0c2f0086c09b910490",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--8d0b9716-247b-4909-a340-354894b51fc5.jpg?p=default&ci_url_encoded=1&ci_sign=57f17767d08a2cbc64a8ec0750261c2ba61b07ce",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--1167c846-5ce7-44ac-b74c-e1ed49138df6.jpg?p=default&ci_url_encoded=1&ci_sign=26be916cc0f8b1bc3f52926d862310e5857c66e6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--a4143cb3-e083-4b0d-9ea9-f873235be884.jpg?p=default&ci_url_encoded=1&ci_sign=ed0675909c1ec10130d276895eac71934d35599f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/2026deb4-9e45-43ea-86bb-833fddb57ca7--08e79c91-e3e0-46da-a2be-4c1f4fb546bb.jpg?p=default&ci_url_encoded=1&ci_sign=c73a792b99b3fc602e838c826b2d177b43c4105b"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      360000
+    ]
+   ]
+  },
+  {
+   "id": "6d6f152ac8d510",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 895000,
+   "area": 160.0,
+   "land": 637.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t6-saint-cyr-sur-mer-83270-25f19b86-5c31-47b7-a4b6-da499fe7f834/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/25f19b86-5c31-47b7-a4b6-da499fe7f834--253dad86-2f9a-4c47-8bc7-f28cc89f620b.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=67ef558814f91b581a6a28a39b379bbd49d713ad",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/25f19b86-5c31-47b7-a4b6-da499fe7f834--253dad86-2f9a-4c47-8bc7-f28cc89f620b.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=67ef558814f91b581a6a28a39b379bbd49d713ad"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     895000
+    ]
+   ]
+  },
+  {
+   "id": "8d2d4de144e59e",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 685000,
+   "area": 148.0,
+   "land": 1796.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-745cc89d-e2da-49f0-9bd3-bc5313664e40/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3e3728c-f121-4f37-b282-50f44f9c4281.jpg?p=default&ci_url_encoded=1&ci_sign=a01b511ff828ec508b34580ecb409cd73be781c6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--638091df-9ea6-4b17-8b9c-ae01dd784bee.jpg?p=default&ci_url_encoded=1&ci_sign=ce92fbd5c1b571912bb4ba9977f1c174d56a4527",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--f4071d20-57a4-422b-96fa-05c06785e885.jpg?p=default&ci_url_encoded=1&ci_sign=c72c9c38edbddf4138a90cc865c38ff439a41ac6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--6a55e112-5932-478b-a07b-577c17758985.jpg?p=default&ci_url_encoded=1&ci_sign=b56f350b19e73ca15ffeaec703739527cac29649",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--70b8eb0d-4d4a-4137-9dd5-a118df6e1241.jpg?p=default&ci_url_encoded=1&ci_sign=687035542b0fbeea1b33ef5ace502e59f565affe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4639284c-9c5c-431d-8bdf-db72c5166f52.jpg?p=default&ci_url_encoded=1&ci_sign=d5fef249ff14983baa35efb332b4f4ee84d45f30",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--710bce35-1922-4260-94d6-164e9fc3059a.jpg?p=default&ci_url_encoded=1&ci_sign=7c2ef5ce706177495f42533e9d31508a61bcf5ed",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--3b37c9ce-5e7d-47a4-b8d6-32de0b1cc5fd.jpg?p=default&ci_url_encoded=1&ci_sign=60269ef5be04738d658c6f9b63083613facee4d3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3f286cb-066c-44ff-8615-444d540cfdcd.jpg?p=default&ci_url_encoded=1&ci_sign=93918cd9c97d0fa564f7c46fbad4488d84f8a6bf",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--1a014835-e799-4323-b18c-fb88d657fc38.jpg?p=default&ci_url_encoded=1&ci_sign=ee61d3d718710ac7bc72b99c98d48e2a3cbdce81",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--643e2b39-f078-491a-9faa-d864c378f175.jpg?p=default&ci_url_encoded=1&ci_sign=6d1d78c4723f0581dd3640c8ddfd0c3d8d4d9f80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     685000
+    ]
+   ]
+  },
+  {
+   "id": "4b21688618434c",
+   "city": "Ceyreste",
+   "price": 680000,
+   "area": 107.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-ceyreste-13600-bbde2b7e-156b-4fb7-8f43-089cbbba1054/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--8b639d9a-e9d7-46bc-8825-530291e0c569.jpg?p=default&ci_url_encoded=1&ci_sign=7788f688dbbb46be18b874734c7c0ee55fa1fe5e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--fbbd22b8-603a-4f99-86e3-14807501132f.jpg?p=default&ci_url_encoded=1&ci_sign=d1455dc89cab7ac26f42f08e266c4533ccc31675",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--9a0701cc-bc62-446a-928b-b1690d487299.jpg?p=default&ci_url_encoded=1&ci_sign=842e43b52bfab34dd2ef9de6c622c0f60cf2f292",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--f3064ead-02e0-44b7-9a78-ddbe61410f73.jpg?p=default&ci_url_encoded=1&ci_sign=b43a0f39679c874d764aa88a3a625c7a360aadab",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--194ed86a-ffe4-467a-a550-e6a9b48b0b47.jpg?p=default&ci_url_encoded=1&ci_sign=3018d2ee617e4471922691e64aa209f01e3d3243",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--51b9e053-4947-47f9-a276-b97b5a35a4d8.jpg?p=default&ci_url_encoded=1&ci_sign=691b4e7a7f064130c7a9d6987a95ca5206c0260a",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--825d9b38-215a-4885-bf77-8f588283cd88.jpg?p=default&ci_url_encoded=1&ci_sign=c4fe93a69c26ae43a09e1f88dc0b2d11e7415b25",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--59ca0c9e-61fe-4253-87dc-c7bbdf98f081.jpg?p=default&ci_url_encoded=1&ci_sign=524e61c7fc90412f83e2732d4645b0fa46275dbb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--bcfb8f34-e762-4117-bde8-4c3025b57202.jpg?p=default&ci_url_encoded=1&ci_sign=641347ddf639abb69508dd6df272435c57e94862",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--b4d9bfc9-891a-433e-b566-043c9629a545.jpg?p=default&ci_url_encoded=1&ci_sign=c4b2ca415e914495d1295305e1d71b5eca9ef316"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     680000
+    ]
+   ]
+  },
+  {
+   "id": "75127d778a0422",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 585000,
+   "area": 93.2,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-5628c40e-604c-4b57-82bc-fb81ccc374ec/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--772d683b-39d8-4419-93c1-961fd8d7de2f.jpg?p=default&ci_url_encoded=1&ci_sign=90a53dfa5535170e11cd9d031164690ced4f97ad",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--328f0572-795d-4925-a814-ab7c25c8eece.jpg?p=default&ci_url_encoded=1&ci_sign=54bad67fcdbb51edf1f4a428ff83cb38a57ce912",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0d7163fe-d2cf-463f-bb93-9557304bc35d.jpg?p=default&ci_url_encoded=1&ci_sign=03f6574f1d6f67eb34e6f85dedcda307508d47e7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--b0dfc207-fd1c-4dc6-97aa-a0c15af84b5d.jpg?p=default&ci_url_encoded=1&ci_sign=177419f080970b5a3718a3ede3a573e26bd3ec48",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--45af5a7e-2e5a-47d7-82d3-9b164d5e710a.jpg?p=default&ci_url_encoded=1&ci_sign=13eeeb9939aa716eaf2ca5baaf0e18a0e2484c0c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--5dae6753-3753-4f1e-a356-7255a6c1c7f8.jpg?p=default&ci_url_encoded=1&ci_sign=c1f73128611b1d0c7e2873c2d4b2fbe44d81c91f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--dea76855-86f7-45de-8c91-9a1f29c11b06.jpg?p=default&ci_url_encoded=1&ci_sign=8abd2503d07e1f1b0cc68c0f20246f207c24c8a8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--2434a78f-1bc9-4045-8012-59b1e7677b83.jpg?p=default&ci_url_encoded=1&ci_sign=08c1d0c936fa152fc3f678f0f42ecddc3a1e0411",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--d45ba959-f860-4ff4-a0a5-a0e9fc9c0a93.jpg?p=default&ci_url_encoded=1&ci_sign=9252e8bf95ecc77331a79009decbf9584fc83172",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--f68cf159-ed53-4ae9-bf66-14468b7a4999.jpg?p=default&ci_url_encoded=1&ci_sign=27e5150fede6a915ce600168c104d190f7f6cac7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--529a23ae-acac-49c0-a4cf-ccd5d226af28.jpg?p=default&ci_url_encoded=1&ci_sign=7c1722fe3a39e41d73708889c3b3ef611320ebfe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--e93d4752-d435-4149-8c36-308184e8fd6b.jpg?p=default&ci_url_encoded=1&ci_sign=27e981f434bcadedbb224a09009c8e58ac59ae25"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     585000
+    ]
+   ]
+  },
+  {
+   "id": "e0e9fdcb5c2158",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 863200,
+   "area": 155.9,
+   "land": 564.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-saint-cyr-sur-mer-83270-cb970350-db15-4a3c-9f72-986cb3e0f8b2/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     863200
     ]
    ]
   },
@@ -70,6 +792,26 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t4-roquefort-la-bedoule-13830-cbe4bebd-ba96-4040-90c4-e56bf3a7f645/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--648e95d7-59ee-4406-b2ae-561065c50041.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=1cf8368eedc32c416bd626e9ffd051896bf0fe51",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--648e95d7-59ee-4406-b2ae-561065c50041.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=1cf8368eedc32c416bd626e9ffd051896bf0fe51",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--923017aa-8337-49a5-baa9-8b30eb8bb160.jpeg?p=default&ci_url_encoded=1&ci_sign=ec13ca4400ad1b3ab232db68aaa8b47f752ef865",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--9f63beed-ce69-4fce-a859-0a75bc630b33.jpg?p=default&ci_url_encoded=1&ci_sign=6c3f0c775215e343eadc984ab38fa410c4b2bfc0",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--4f50aed7-d302-45eb-a488-d2ffc666f9ba.jpeg?p=default&ci_url_encoded=1&ci_sign=7520eb2d4c64c08203bbd0746b3b12dc6188a060",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--a4f8bc51-f1eb-450b-b2a7-3d4c23f93cdf.jpeg?p=default&ci_url_encoded=1&ci_sign=f41b7709cf47d757cc1799f263cfabc90f892229",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--6dbd700a-ae09-433b-9bc6-775fba4aa9db.jpg?p=default&ci_url_encoded=1&ci_sign=fa3ab4f7ba0222e30211ce06345507c208203792",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--1eebdbc7-62b6-48bd-ac49-4a969024867b.jpg?p=default&ci_url_encoded=1&ci_sign=0de18bab509a40697f915bfa001b9cd886597df0",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--b81f9c7a-1c70-41da-9601-d585ff89bd1f.jpeg?p=default&ci_url_encoded=1&ci_sign=af4f827ce87232074d31838b87be1d205a84b725",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--8c910749-9180-44da-bac5-7c7b92f47f9b.jpg?p=default&ci_url_encoded=1&ci_sign=d66cb614bb5b5c709dc8e2b4ac3507ac59c4d2ee",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--8ee22b2f-0c7a-4052-ae1f-6346c96e9492.jpeg?p=default&ci_url_encoded=1&ci_sign=ad33de3acab0de6b28cf3c04fa735f4bd932c9f9",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--9025300d-a005-4ab4-aa64-d8e662f9aab1.jpeg?p=default&ci_url_encoded=1&ci_sign=190cb475ed725f80ad74952402c4b4a505623374",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--600f846b-1b50-421f-b1e2-ba7d35ea5f73.jpeg?p=default&ci_url_encoded=1&ci_sign=78981d8c1c982838d84e3c8db55710286b82de9d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--5b11404d-5e0e-40ad-84b2-e9f65461bfcc.jpeg?p=default&ci_url_encoded=1&ci_sign=8a76a37dd24be72ef155c58737d27f4851177648",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--d0036064-6dcb-445d-a7a1-557954be0b0f.jpeg?p=default&ci_url_encoded=1&ci_sign=c71c20fe199a6ef901ac368bd9e0f77f18f4f59a",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--43d0f888-e4d0-4d1b-92c0-15f452c9e874.jpg?p=default&ci_url_encoded=1&ci_sign=46941f9b84e92d5130f7fc26ff27b70f8c88f582",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--4febb87f-8693-411f-add0-c1197b1b9b90.jpg?p=default&ci_url_encoded=1&ci_sign=83eb4849adfa8501539e80d189a706fa199e0fb6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cbe4bebd-ba96-4040-90c4-e56bf3a7f645--5b71db71-c288-4000-9647-9b3ea53f654b.jpg?p=default&ci_url_encoded=1&ci_sign=c2b587c7339a609612ba9669a5418cf1daa70af1"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -93,6 +835,20 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-c7c58f12-d997-4757-a1c0-ac3dafe71d29/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--3331eeb3-2b25-4e68-88e3-fa14c3ff7c29.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e8bf11b5c6a4d153d621d42549ecafcaee7821a0",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--3331eeb3-2b25-4e68-88e3-fa14c3ff7c29.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e8bf11b5c6a4d153d621d42549ecafcaee7821a0",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--a027d0db-fd45-4a38-ba69-921bc2720a3e.jpg?p=default&ci_url_encoded=1&ci_sign=05c21db1d177bf57f20cba03cf4659ff91eab74d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--cc5e022b-8223-49f5-9540-6ea5eba9beb9.jpg?p=default&ci_url_encoded=1&ci_sign=74450987187e57973a265cd8ca405519af0af99e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--6e648fa3-3192-4d5d-bc80-32cf69f72532.jpg?p=default&ci_url_encoded=1&ci_sign=406331d80466852df303b75adb6bf96293718b89",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--7defa188-139b-45bd-8c40-033542110909.jpg?p=default&ci_url_encoded=1&ci_sign=bcfa6af893cb7900b40962b0488a97a984c12037",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--3311b098-0f4b-45fe-9831-5688c73cd5b1.jpg?p=default&ci_url_encoded=1&ci_sign=c6e01e9dac578bd5769dd0fc52d6cc93cdcfa1d2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--0764ce78-ca8c-405f-9c9c-875c8eb97014.jpg?p=default&ci_url_encoded=1&ci_sign=6605089aac8e621ac709d4ebd99765f61dd22f4e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--cbb28093-0019-482a-8622-adb6a9ba4c54.jpg?p=default&ci_url_encoded=1&ci_sign=c5ad76aa2de4a19a78cd1aca577d5861afd201b4",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--776d5fcb-5661-4a89-b498-4350e01d209e.jpg?p=default&ci_url_encoded=1&ci_sign=5afeb7356118bcb07535149717e0c207d354e37f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--8b5b71b2-2e1f-42a9-b2d4-74de7e240efb.jpg?p=default&ci_url_encoded=1&ci_sign=2be700fecbc68c7a313d0698cee506be7693cbda",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/c7c58f12-d997-4757-a1c0-ac3dafe71d29--892b94e0-e3c5-41a6-8195-dbedd8c7ece8.jpg?p=default&ci_url_encoded=1&ci_sign=1f5684bfea700ac693482bf9cfdb28575b591aea"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -117,6 +873,27 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-07fc420f-0ade-40ce-a0dd-45bd52107027/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--9d8b76a4-793e-4531-b867-2828868aecb1.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4a5de0bb0185fa3025e451ae6d6426930d3816c8",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--9d8b76a4-793e-4531-b867-2828868aecb1.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=4a5de0bb0185fa3025e451ae6d6426930d3816c8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--b612b883-7f55-40bf-97f0-8c612119dbd8.jpg?p=default&ci_url_encoded=1&ci_sign=4101227899380151f208ee22faf79bb12310553e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--427e3e7a-ffe3-4667-bab1-778be3e50b0d.jpg?p=default&ci_url_encoded=1&ci_sign=7f2cdd17f75172330e304fe19b269f43971093e0",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--caca3384-8a42-46e8-a39c-cb003ed519b9.jpg?p=default&ci_url_encoded=1&ci_sign=665eca5aac9424f6c3af8018b5d94f3850b7f851",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--6e7f1039-37ea-4d43-809d-d1cd3226de4e.jpg?p=default&ci_url_encoded=1&ci_sign=f41b7edd95882109bb71ceadf2daf187a55d965e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--8b1a04dc-8a36-4c77-81a1-1a7a9b107142.jpg?p=default&ci_url_encoded=1&ci_sign=be7997bc2bd57606b05efdecb6f6d53e2ec0c666",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--7f73f662-700f-44e0-aa8b-1ce868a0176f.jpg?p=default&ci_url_encoded=1&ci_sign=5a0bc39e8bf04783f06d8fe7ffa3f2c13d426ced",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--c123ff2e-6ae0-4bee-9b99-9d472bae42a1.jpg?p=default&ci_url_encoded=1&ci_sign=7cb74af8e4140aac9a223f8db8819775d17d4037",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--bdb45863-197b-42c9-834c-b3e845f7c36f.jpg?p=default&ci_url_encoded=1&ci_sign=1bb21d42583c8a75272b1eeb6c420a5aecf80256",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--97fae9f4-ee99-47f0-b646-e28841b5e1bb.jpg?p=default&ci_url_encoded=1&ci_sign=e0f0e2df24dc2b8ff876358949c8e43e09debd4e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--742802f4-b972-44c7-a57b-30a4e8a2572e.jpg?p=default&ci_url_encoded=1&ci_sign=5f0b34755dbefd9aab167910cdb8365e433124d2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--67e2384c-67a4-4c9d-89b3-ae1e0132eae1.jpg?p=default&ci_url_encoded=1&ci_sign=b418e59db68fdd294ba8c9705850c5ce1d88ebc7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--2cf2db89-b71e-45bc-9049-8740e6f99f5f.jpg?p=default&ci_url_encoded=1&ci_sign=a60b56ff3e8ef720fc403b31768610dfad11cdd3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--cc10fd45-c096-4d02-b2ad-4a63a092f983.jpg?p=default&ci_url_encoded=1&ci_sign=71f8f6242626c09a79394d62ee0f9b6caba9a28b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--ac309b67-dfd9-4004-8264-d69c908a998b.jpg?p=default&ci_url_encoded=1&ci_sign=304228f6687e7c010337d840373401667c681484",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--8162dbdf-2081-4fc7-8974-348174ed4dc2.jpg?p=default&ci_url_encoded=1&ci_sign=3fd498aa7ba430841ee955f6446400945052a90d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--9bc5e5bc-f820-4595-b78a-c534abaed773.jpg?p=default&ci_url_encoded=1&ci_sign=d70d60442ea6c25cc589c599f00ff6e9b8015d87",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/07fc420f-0ade-40ce-a0dd-45bd52107027--45e4f45c-41ee-4d39-b928-ba8001590646.jpg?p=default&ci_url_encoded=1&ci_sign=35742ab0fd6ce0b0d9803fc6f83eb748feeaeeb1"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -142,12 +919,112 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t3-la-ciotat-13600-e44972a4-4c20-4475-aba9-025ba0b9fc47/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--0ad91ddb-7007-448a-9304-7dd4a252ccd0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=0989e34d5aa9f290d1da951dbc916f4f429a3fed",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--0ad91ddb-7007-448a-9304-7dd4a252ccd0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=0989e34d5aa9f290d1da951dbc916f4f429a3fed",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--fa9173eb-3103-430a-97f7-14f93f4adcbc.jpg?p=default&ci_url_encoded=1&ci_sign=8dd9b5eb0841589921a8fb95e8fbecc4af89981e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--9fe34c21-6705-4e50-bc59-8b472c8a95fa.jpg?p=default&ci_url_encoded=1&ci_sign=9f68fc30d563fdd5c8a6d1fd3367b958cc8f78fa",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--17748503-e044-4d37-a9cc-56e494eb613b.jpg?p=default&ci_url_encoded=1&ci_sign=a49fe4c222683edd6bb4379325668567aa383345",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--9b444c5a-add9-4bbc-bb5d-ad36b59df1e1.jpg?p=default&ci_url_encoded=1&ci_sign=13039041beb912fb1d9b703a35abbb13855ecc0b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--a04c17cd-7f4d-405b-9613-ffdc6c446b60.jpg?p=default&ci_url_encoded=1&ci_sign=f7a2415f9cdc08acc7d672f0ff12f9bfcc85417c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--21d2da73-98c1-401e-a770-824640ad7eda.jpg?p=default&ci_url_encoded=1&ci_sign=2ae2edfa628140baef05ae3e58f23f6e1e9d8e0e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--baec030e-d2b3-48b4-8886-ecb008d9438d.jpg?p=default&ci_url_encoded=1&ci_sign=0038f7bdefd04e5cb4b8a5c1bf60afeb280e913d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--af36caca-2506-4f83-9ba1-69870335fc55.jpg?p=default&ci_url_encoded=1&ci_sign=e4d1f68e0ce8f100f95f2a6c8990599a5ea84c5e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--130b0d9e-b38b-4cc8-8dd6-92f6c473448d.jpg?p=default&ci_url_encoded=1&ci_sign=2516523ac90eec1a61a1d5512734bbaeab8f34ca",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--cbeb36c4-d0b1-4f85-986f-baf304f95846.jpg?p=default&ci_url_encoded=1&ci_sign=2e084081f87c1ed6a1f3ba779df34167988968ca",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--d71b45f7-63f3-4cdf-82e3-8676bfaa57b1.jpg?p=default&ci_url_encoded=1&ci_sign=49dc0ce020dde1963570ac824acf213e9a7d80ec",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--32cca5ee-33d8-41fa-921a-04944b2ad969.jpg?p=default&ci_url_encoded=1&ci_sign=1bb86728f9d660f768f11922b8cceda18505bc75",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--0ca270e1-1a72-4d4d-a8da-c63b18cc4c10.jpg?p=default&ci_url_encoded=1&ci_sign=52688b8cf5fadf304d1ab235b3b90fc90143406b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--34f91f9f-bf3a-4a8e-96b9-9db9800b000d.jpg?p=default&ci_url_encoded=1&ci_sign=ecf3b30e815dd14beeb3bcb23481dd92eb214e5c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--bc5df874-a07d-4746-948c-552781cab410.jpg?p=default&ci_url_encoded=1&ci_sign=af706285619da91c2315f80dfc0f93a802f2912a",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--7f811ac1-49fa-445e-900d-229f6d9c54da.jpg?p=default&ci_url_encoded=1&ci_sign=92b75d674df12616d739179a849bc134f965c174",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/e44972a4-4c20-4475-aba9-025ba0b9fc47--a4a79e17-4b96-4097-a6cb-679c02a2a17e.jpg?p=default&ci_url_encoded=1&ci_sign=19523ede75c5cdc23bf14abeb90b6c13e4e4db39"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      419000
+    ]
+   ]
+  },
+  {
+   "id": "81ceecb05ddaa4",
+   "city": "La Ciotat",
+   "price": 531000,
+   "area": 95.7,
+   "land": 440.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t3-la-ciotat-13600-ff6c9664-9ecc-4276-89eb-44ccea444eac/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--cc3b95d5-99d9-4481-9bc3-04f9d0cf1b5d.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=b1822e9f1848b2e1eeb4902acc9a7e4394280885",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--cc3b95d5-99d9-4481-9bc3-04f9d0cf1b5d.jpeg?p=estate-result-item&ci_url_encoded=1&ci_sign=b1822e9f1848b2e1eeb4902acc9a7e4394280885",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--2cf816a1-0be7-4ccb-aac5-15fe3889e452.jpeg?p=default&ci_url_encoded=1&ci_sign=7b5fe82b483230b9b8680c74db24632614ecde71",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--fa2b15ac-3d57-42c1-ba2a-1f9c8cea65f3.jpeg?p=default&ci_url_encoded=1&ci_sign=cf578000092edad1ea6eeb065174be608263d18c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--5538fd62-5e68-437c-8bea-3d7909660203.jpeg?p=default&ci_url_encoded=1&ci_sign=aa02663c1e028f03680c12d5fbc4b92431c72200",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--21f10770-070e-4d94-a3cc-5c5f95b5a3b7.jpeg?p=default&ci_url_encoded=1&ci_sign=e077fb302900067e967627af070c82481c65274c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--acca8ca5-f14c-4ddc-9a47-d7b90df7ea1a.jpeg?p=default&ci_url_encoded=1&ci_sign=57e437630917de71b1cab56d3c2635a28a0ab42b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--612d2cf9-82b1-47e2-9a0e-cde6ae3c2e99.jpeg?p=default&ci_url_encoded=1&ci_sign=9e49c00359e5ebd95297e2a331740d73f269db94",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--a6a11336-d433-4e1d-9755-742d138061ae.jpeg?p=default&ci_url_encoded=1&ci_sign=7cd082457e6e66ce75d83afa5e9dec342052a1fe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--c8e1edf6-9bd8-41b0-a894-eaa003af3ad8.jpeg?p=default&ci_url_encoded=1&ci_sign=eb159ad8f9d9df3fe765a3aeac06128d3450c431",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--2dde16a3-deba-4151-b97b-a02abadb65da.jpeg?p=default&ci_url_encoded=1&ci_sign=fd3ae74415df03b75784cddd9dd9cf5d945a457c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--484b8433-c6b4-4929-841b-eb513096f49a.jpeg?p=default&ci_url_encoded=1&ci_sign=493d9e4790a893bd075d39561d98e881df755db7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--8e185131-b005-43aa-ad14-d2ec7d6af159.jpeg?p=default&ci_url_encoded=1&ci_sign=a102bfac6946c540fc3ce6bd115aaa5fdf914233",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/ff6c9664-9ecc-4276-89eb-44ccea444eac--ef49ddaf-0093-4d6d-a224-d3d45c13db8d.jpeg?p=default&ci_url_encoded=1&ci_sign=dc6761e6bea4713e7fccf47562ba2e0d9d933d1b"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     531000
+    ]
+   ]
+  },
+  {
+   "id": "dfdb28d1bfd788",
+   "city": "La Ciotat",
+   "price": 765000,
+   "area": 165.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-la-ciotat-13600-f1b0591d-36ef-4b84-85ec-db67d569062c/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--18173aeb-0670-430c-91d0-c08623b69047.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e99adfb3b32e2c5257bff8308182a7e0624f7b8d",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--18173aeb-0670-430c-91d0-c08623b69047.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=e99adfb3b32e2c5257bff8308182a7e0624f7b8d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--ce2dd6f4-26f4-410c-be00-fc560f727a2c.jpg?p=default&ci_url_encoded=1&ci_sign=8df131e193f0f7682fbda1943e5e3c3e40b28285",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--7d400e11-550c-41d7-9d5f-88edc6608d90.jpg?p=default&ci_url_encoded=1&ci_sign=56c761c19b92244990905c35572622ff3fd7806b",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--823a44c3-7bad-4323-8b99-8f4cc9fbe80f.jpg?p=default&ci_url_encoded=1&ci_sign=0b21d00caf709c6b9ae2e2eb7417a1e0eab14b3d",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--2df5f5db-72f6-4fa3-83b1-b2e649b8016f.jpg?p=default&ci_url_encoded=1&ci_sign=805d5d62256d8f4c2484e266917cad082ab7d14f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--b42739a5-f5c1-4da9-98b2-0446c31bb4c7.jpg?p=default&ci_url_encoded=1&ci_sign=64559e402917abc128ec598abd9d162b18d56498",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--5b072567-fd66-4631-9573-7c01304dfba6.jpg?p=default&ci_url_encoded=1&ci_sign=f5042c1b92b1c35db131ec39dc1ab9be7ece15d1",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--6814ddf1-153e-4244-98d6-ba1458740f1d.jpg?p=default&ci_url_encoded=1&ci_sign=b40a961721bfc4544a00b35da862209e8b4c4cbc",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--de8a8c81-167e-46c6-b721-1373c5bf66ea.jpg?p=default&ci_url_encoded=1&ci_sign=e795d895f2a258af1314a61c8bb7f9ec238b08f6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--4840aa53-2b62-4045-9bbb-9281b9c60e15.jpg?p=default&ci_url_encoded=1&ci_sign=93af27823cc0b27e9624d2a3fb1dd970135074d7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--7b886fb9-c566-45ac-828f-e199b3d39f85.jpg?p=default&ci_url_encoded=1&ci_sign=0ac1cd37573730de3da8e2e12546b5875f4af549",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--ec02d18c-fdfa-4f95-9d6e-646e5c42d9e2.jpg?p=default&ci_url_encoded=1&ci_sign=d42d74f490520be83fff99f8a1134af8b46f2f70",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/f1b0591d-36ef-4b84-85ec-db67d569062c--c5bbb9b1-053f-4cd7-9637-d2bd3915f981.jpg?p=default&ci_url_encoded=1&ci_sign=5ce07ed62de033190f0c4f8b25a09859829e7042"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     765000
     ]
    ]
   },
@@ -167,12 +1044,85 @@
    "src": "Orpi",
    "url": "https://www.orpi.com/annonce-vente-maison-t6-la-ciotat-13600-a6ece5cd-34e7-4225-befc-2d04d3dc3044/",
    "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--71e39523-1736-481d-a7ea-16602d1dc3a0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=102a1a0c5fc2b90b7a2246ea8d8dec25384a29c8",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--71e39523-1736-481d-a7ea-16602d1dc3a0.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=102a1a0c5fc2b90b7a2246ea8d8dec25384a29c8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--ae903491-ecb1-4dcd-b965-836070953ea4.jpg?p=default&ci_url_encoded=1&ci_sign=eddb73057cd13f2daefc4049825ac9f5bf94d3b1",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--80a933a7-4bdc-4276-a2a1-cd9d3b1ce39c.jpg?p=default&ci_url_encoded=1&ci_sign=d3b3750d58f160461815d96211a66d13f80025c7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--4905ab9c-200e-4ef0-a0c2-34475e27ae1f.jpg?p=default&ci_url_encoded=1&ci_sign=2cfaddd5d325b588a8e88d6a774f640f34458949",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--c29a6f3c-84f3-4ab3-b7e8-fbe54ca19ddf.jpg?p=default&ci_url_encoded=1&ci_sign=c14b6f8b638f5bb05db5777366740e88512b2781",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--d57a542a-7fcc-4ba8-b66a-4273827793c6.jpg?p=default&ci_url_encoded=1&ci_sign=13295fd83614f7deb04224c749b9c631cddf83d1",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--6cbbf969-47b7-4e24-a8b9-a02a83fd46ab.jpg?p=default&ci_url_encoded=1&ci_sign=0a00023f73f70e474a65daee377dbf6fe4f7bdb6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--48439005-d32f-4bba-8b3f-e0b7456bc6be.jpg?p=default&ci_url_encoded=1&ci_sign=5be5d7125b8dddcd2d766974f95111c7755a2105",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--a82a15ac-0f9b-4487-812f-b37866432188.jpg?p=default&ci_url_encoded=1&ci_sign=2b8468eec4cdfa232f0ebeefd1bf34342a6bc9f2",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--d0f36a29-83df-4e69-99da-fbe52c68d897.jpg?p=default&ci_url_encoded=1&ci_sign=496fb6934d8b47ca8c50b33ea8e7c6f5a8b56700",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--1c61c5b2-e508-482f-98ec-c5ade12574e9.jpg?p=default&ci_url_encoded=1&ci_sign=4841a8363c6a6fde012ac6a9781cfdeb07437d85",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--d0265c7c-0ed8-4519-99d2-0f3049ce0ec2.jpg?p=default&ci_url_encoded=1&ci_sign=c1a4c16e62d859596329f83bbfa7732ff84fc0f1",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--6a35f05c-60c1-4232-8b6c-c4cd5d3f1e60.jpg?p=default&ci_url_encoded=1&ci_sign=1610dc2957fdeefcf48dfe192066b18d12c75dab",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/a6ece5cd-34e7-4225-befc-2d04d3dc3044--ed660d50-c7c6-410b-b36a-f1bfc2184df0.jpg?p=default&ci_url_encoded=1&ci_sign=4d701b1eee563127d039c5f6edc91de8183f42b6"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      447000
+    ]
+   ]
+  },
+  {
+   "id": "e23c3602c7adc8",
+   "city": "La Ciotat",
+   "price": 739000,
+   "area": 152.0,
+   "land": 5680.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-152m2/r2181247",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/08/27/0198eb7474fffca695fab0b2796f73d9.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/08/27/0198eb7474fffca695fab0b2796f73d9.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2025/08/27/0198eb7474641cffa0ee259d62407c21.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     739000
+    ]
+   ]
+  },
+  {
+   "id": "be22e8368c4c7c",
+   "city": "La Ciotat",
+   "price": 599000,
+   "area": 92.0,
+   "land": 0.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-la-ciotat-92m2/r2167532",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-11/product-2236068-1.jpg?ts=202611250915&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-11/product-2236068-1.jpg?ts=202611250915&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-11/product-2236068-2.jpg?ts=202611250915&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     599000
     ]
    ]
   },
@@ -186,17 +1136,52 @@
    "kind": "house",
    "tags": [
     "201 lots",
-    "Surface Carrez"
+    "Surface Carrez",
+    "Jardin",
+    "Garage"
    ],
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-2-pieces-la-ciotat-40m2/r2166780",
    "photo": "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-1.jpg?ts=202611241123&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-1.jpg?ts=202611241123&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-2.jpg?ts=202611241123&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-3.jpg?ts=202611241123&format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      235000
+    ]
+   ]
+  },
+  {
+   "id": "ae807191861089",
+   "city": "La Ciotat",
+   "price": 895000,
+   "area": 172.0,
+   "land": 1270.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-la-ciotat-172m2/r2157181",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/11/11/01a1c9d4b58aee2b62127423497d8e09.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/11/11/01a1c9d4b58aee2b62127423497d8e09.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/11/11/01a1c9d4b50b6cb253f8f2940205c1ae.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     895000
     ]
    ]
   },
@@ -216,6 +1201,10 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-75m2/r2150445",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed38ef8d0bd987f8f529b4bd6f.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed38ef8d0bd987f8f529b4bd6f.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed3868723f1a8165f380605d60.png?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -240,12 +1229,129 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-la-ciotat-106m2/r2150581",
    "photo": "https://images.iadfrance.fr/property/broadcast/2025/08/14/0198a8d9bed0d18afc4d816202e49820.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/08/14/0198a8d9bed0d18afc4d816202e49820.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/11/04/01a1a7eab24f73a052a23cb13cbce519.png?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      290000
+    ]
+   ]
+  },
+  {
+   "id": "18105b4da58ff9",
+   "city": "La Ciotat",
+   "price": 1280000,
+   "area": 190.0,
+   "land": 700.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-la-ciotat-190m2/r2120317",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/11/12/01a1cf0fa224e4b95c8b3b57b204d8f8.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/11/12/01a1cf0fa224e4b95c8b3b57b204d8f8.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/11/12/01a1cf1223e77821af13dcc52c3564d1.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1280000
+    ]
+   ]
+  },
+  {
+   "id": "5864d4c4ca96fa",
+   "city": "La Ciotat",
+   "price": 1350000,
+   "area": 367.0,
+   "land": 1400.0,
+   "rooms": 11,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-11-pieces-la-ciotat-367m2/r2131528",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/07/01a1168ff81bcd9538845e8aca8c4382.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/07/01a1168ff81bcd9538845e8aca8c4382.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/10/07/01a1168ffaee734d75f4a8ffc6ce5c9f.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1350000
+    ]
+   ]
+  },
+  {
+   "id": "238cda210817a1",
+   "city": "La Ciotat",
+   "price": 626000,
+   "area": 132.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-132m2/r2120729",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-1.jpg?ts=202609280857&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-1.jpg?ts=202609280857&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-2.jpg?ts=202609280857&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-3.jpg?ts=202609280857&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     626000
+    ]
+   ]
+  },
+  {
+   "id": "e68e783e1131a8",
+   "city": "La Ciotat",
+   "price": 750000,
+   "area": 135.0,
+   "land": 485.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-135m2/r2115138",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d74db976932d6f5ee9da69f8a38a.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d74db976932d6f5ee9da69f8a38a.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d74db39f43f886aa40b7815810ac.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     750000
     ]
    ]
   },
@@ -259,17 +1365,80 @@
    "kind": "house",
    "tags": [
     "30 lots",
-    "Surface Carrez"
+    "Surface Carrez",
+    "Jardin"
    ],
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-2-pieces-la-ciotat-52m2/r2116695",
    "photo": "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-1.jpg?ts=202610221123&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-1.jpg?ts=202610221123&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-2.jpg?ts=202610221123&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-3.jpg?ts=202610221123&format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      416000
+    ]
+   ]
+  },
+  {
+   "id": "e99c1ef6aca82e",
+   "city": "La Ciotat",
+   "price": 945000,
+   "area": 159.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-159m2/r2108460",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-09/product-2175100-1.jpg?ts=202609101539&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2175100-1.jpg?ts=202609101539&format=auto&width=600"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     945000
+    ]
+   ]
+  },
+  {
+   "id": "b60dd8a5db9952",
+   "city": "La Ciotat",
+   "price": 686400,
+   "area": 251.0,
+   "land": 600.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-la-ciotat-251m2/r2102173",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/05/01a0703d6e85aee481cc095fbc7ebfdb.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/05/01a0703d6e85aee481cc095fbc7ebfdb.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/05/01a0703d66bf75c9c660e8575bfb922f.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     686400
     ]
    ]
   },
@@ -290,12 +1459,74 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-la-ciotat-61m2/r2088726",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba9d9391a2bf6dd6d7e297de9be.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba9d9391a2bf6dd6d7e297de9be.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba62aeecdfbf8fbfb58d8daaaaa.png?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      380000
+    ]
+   ]
+  },
+  {
+   "id": "f1a47b332247df",
+   "city": "La Ciotat",
+   "price": 720000,
+   "area": 102.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-la-ciotat-102m2/r2051960-15",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-1.jpg?ts=202607031140&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-1.jpg?ts=202607031140&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-2.jpg?ts=202607031140&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-3.jpg?ts=202607031140&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     720000
+    ]
+   ]
+  },
+  {
+   "id": "73204eef5f1ac4",
+   "city": "La Ciotat",
+   "price": 735000,
+   "area": 107.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-la-ciotat-107m2/r2051960-17",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-1.jpg?ts=202607021401&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-1.jpg?ts=202607021401&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-2.jpg?ts=202607021401&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-3.jpg?ts=202607021401&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     735000
     ]
    ]
   },
@@ -315,12 +1546,251 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-la-ciotat-49m2/r2044209",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7cf99c52824125f87089634aff5.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7cf99c52824125f87089634aff5.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7d005e0e82803809014984e7f49.jpg?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      310000
+    ]
+   ]
+  },
+  {
+   "id": "bb02b2d397b858",
+   "city": "La Ciotat",
+   "price": 580000,
+   "area": 106.0,
+   "land": 396.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-la-ciotat-106m2/r2029294",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/05/22/019e50d2cb93ca9ba682b567ce125c74.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/05/22/019e50d2cb93ca9ba682b567ce125c74.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/05/22/019e5118ce25d3734081e078c9bb347d.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     580000
+    ]
+   ]
+  },
+  {
+   "id": "c2dc5491296c01",
+   "city": "La Ciotat",
+   "price": 1550000,
+   "area": 225.0,
+   "land": 867.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-la-ciotat-225m2/r1899105",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/12/03/019ae4ea90fccf3927a89b16aebb2cec.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/12/03/019ae4ea90fccf3927a89b16aebb2cec.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2025/12/03/019ae4ea8ff39c33ed075a816a61c334.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1550000
+    ]
+   ]
+  },
+  {
+   "id": "6971ff1e6e676c",
+   "city": "La Ciotat",
+   "price": 660000,
+   "area": 165.0,
+   "land": 590.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-la-ciotat-165m2/r896554",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-1.jpg?ts=202103031854&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-1.jpg?ts=202103031854&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-2.jpg?ts=202103031854&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-3.jpg?ts=202103031854&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     660000
+    ]
+   ]
+  },
+  {
+   "id": "d1b4d43125a304",
+   "city": "Ceyreste",
+   "price": 1450000,
+   "area": 170.0,
+   "land": 1000.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-ceyreste-170m2/r2181898",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a283555889b8d828cc36b9bce82861.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1450000
+    ]
+   ]
+  },
+  {
+   "id": "8d3cd7cc4418f0",
+   "city": "Ceyreste",
+   "price": 2480000,
+   "area": 301.0,
+   "land": 10857.0,
+   "rooms": 8,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-ceyreste-301m2/r2114089",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/17/01a0ae8f67af0645867d0d58ab2308b5.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/17/01a0ae8f67af0645867d0d58ab2308b5.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebb01983e313316d754fd9355e77f.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2480000
+    ]
+   ]
+  },
+  {
+   "id": "511ab65f47b0c5",
+   "city": "Ceyreste",
+   "price": 945000,
+   "area": 182.0,
+   "land": 1100.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-ceyreste-182m2/r2099625",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/08/31/01a058026708d1b5bb7bb4711f6deafe.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/08/31/01a058026708d1b5bb7bb4711f6deafe.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d854158ff33810dc2c848545bb56.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     945000
+    ]
+   ]
+  },
+  {
+   "id": "0ae9d02277e341",
+   "city": "Ceyreste",
+   "price": 629000,
+   "area": 125.0,
+   "land": 1105.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-ceyreste-125m2/r2088182",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/08/11/019ff17d51bb3af0963aeddabd13b9cb.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/08/11/019ff17d51bb3af0963aeddabd13b9cb.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/08/11/019ff148450b1a1a5f661d76b058cbe4.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     629000
+    ]
+   ]
+  },
+  {
+   "id": "554649721a95dd",
+   "city": "Ceyreste",
+   "price": 990000,
+   "area": 145.0,
+   "land": 0.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-ceyreste-145m2/r2040771",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/07/15/019f671fad5865c0e074be990b4c3017.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/07/15/019f671fad5865c0e074be990b4c3017.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/07/15/019f671fabcbbc1ff3fd7a43a71b2514.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     990000
     ]
    ]
   },
@@ -339,12 +1809,157 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-ceyreste-80m2/r1893757",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c8978f6784bb6158cda3ddc9e.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c8978f6784bb6158cda3ddc9e.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c89b3f785fdcae2445871e1f7.jpg?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      389000
+    ]
+   ]
+  },
+  {
+   "id": "5cc138c052cfd5",
+   "city": "Ceyreste",
+   "price": 889000,
+   "area": 148.0,
+   "land": 1428.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-ceyreste-148m2/r1954961",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/02/23/019c89baadb0b9e78574613bb8001516.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/02/23/019c89baadb0b9e78574613bb8001516.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/02/23/019c89bb4fd6d82b68693f98eac23213.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     889000
+    ]
+   ]
+  },
+  {
+   "id": "e760eb83ada44a",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 650000,
+   "area": 120.0,
+   "land": 317.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-saint-cyr-sur-mer-120m2/r2153453",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/11/07/01a1b5c9188ac48a3de5be8acc8adb43.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/11/07/01a1b5c9188ac48a3de5be8acc8adb43.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/11/06/01a1b1223d502996f65f8fb530a4cc8c.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     650000
+    ]
+   ]
+  },
+  {
+   "id": "6b75e1dc09db79",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1380000,
+   "area": 270.0,
+   "land": 1008.0,
+   "rooms": 8,
+   "kind": "house",
+   "tags": [],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-8-pieces-saint-cyr-sur-mer-270m2/r2146889",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a1693afa8043ee5d6fb2f7f88eb101.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a1693afa8043ee5d6fb2f7f88eb101.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a1693b697f069038370e910873b45c.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1380000
+    ]
+   ]
+  },
+  {
+   "id": "e5fa1c9e0bb327",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 884000,
+   "area": 145.0,
+   "land": 1500.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-saint-cyr-sur-mer-145m2/r2136445",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a168208c6dde3c54b33c66f23e2217.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a168208c6dde3c54b33c66f23e2217.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a16820889023585e7e8799450a1ad4.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     884000
+    ]
+   ]
+  },
+  {
+   "id": "d1885b31279304",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1449000,
+   "area": 167.0,
+   "land": 790.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-saint-cyr-sur-mer-167m2/r2129676",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/09/01a11fb345b62457db13d68e56971e4e.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/09/01a11fb345b62457db13d68e56971e4e.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/10/12/01a12edab88b69b846df01f62129e494.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1449000
     ]
    ]
   },
@@ -363,12 +1978,102 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-saint-cyr-sur-mer-92m2/r2125318",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d402d507ecb00301f25c4fae252e.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d402d507ecb00301f25c4fae252e.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d40354fbfc5521bc9d8e490ce6ab.png?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      492000
+    ]
+   ]
+  },
+  {
+   "id": "6316654e42ced6",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 829000,
+   "area": 132.0,
+   "land": 400.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-saint-cyr-sur-mer-132m2/r2123125",
+   "photo": "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-1.jpg?ts=202610191152&format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-1.jpg?ts=202610191152&format=auto&width=600",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-2.jpg?ts=202610191152&format=auto&width=800",
+    "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-3.jpg?ts=202610191152&format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     829000
+    ]
+   ]
+  },
+  {
+   "id": "4a4d11fb804004",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 850000,
+   "area": 113.0,
+   "land": 860.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-saint-cyr-sur-mer-113m2/r2114706",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/08/22/01a02a23e8d6290f9cef6a7d67bbf8b8.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/08/22/01a02a23e8d6290f9cef6a7d67bbf8b8.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/08/22/01a02a24c152e889f49aab150b16e131.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     850000
+    ]
+   ]
+  },
+  {
+   "id": "63c0251e1bbbd1",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 849000,
+   "area": 192.0,
+   "land": 6758.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-7-pieces-saint-cyr-sur-mer-192m2/r2114787",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/22/01a0c9718770dda5a92e8304fcae3ab9.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/22/01a0c9718770dda5a92e8304fcae3ab9.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/22/01a0c971df23f919e7a9cae54b967193.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     849000
     ]
    ]
   },
@@ -389,12 +2094,433 @@
    "src": "iad",
    "url": "https://www.iadfrance.fr/annonce/maison-vente-3-pieces-saint-cyr-sur-mer-72m2/r2065799",
    "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/24/01a16e5c938ef01cd3a706b8be782c8e.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/24/01a16e5c938ef01cd3a706b8be782c8e.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/07/13/019f5ab1f1c20f76a81fcc9dbefce5d1.jpg?format=auto&width=800"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      450000
+    ]
+   ]
+  },
+  {
+   "id": "cc032521bef0ed",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1540000,
+   "area": 223.0,
+   "land": 991.0,
+   "rooms": 9,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-9-pieces-saint-cyr-sur-mer-223m2/r2061939",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/05/29/019e7437af0dc346eda69524af95fca6.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/05/29/019e7437af0dc346eda69524af95fca6.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/05/29/019e743d5710a99a4f38e6a26c3a0996.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1540000
+    ]
+   ]
+  },
+  {
+   "id": "b764197ebde251",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1290000,
+   "area": 230.0,
+   "land": 3400.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-saint-cyr-sur-mer-230m2/r1990923",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/06/17/019ed6cabdc3abccd93cf288d3bb1301.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/06/17/019ed6cabdc3abccd93cf288d3bb1301.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/06/17/019ed6cde390f2ad627f21b249c246e7.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1290000
+    ]
+   ]
+  },
+  {
+   "id": "5bcb943382a696",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1850000,
+   "area": 380.0,
+   "land": 7400.0,
+   "rooms": 15,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-15-pieces-saint-cyr-sur-mer-380m2/r2030659",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebcafdc5fdef806821f5426409abe.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebcafdc5fdef806821f5426409abe.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebcafdf496f719499219c2986c259.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1850000
+    ]
+   ]
+  },
+  {
+   "id": "262dea0ca36cd1",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 729000,
+   "area": 100.0,
+   "land": 506.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-saint-cyr-sur-mer-100m2/r1945290",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/02/16/019c65b61c2ad571b521004f95798483.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/02/16/019c65b61c2ad571b521004f95798483.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/02/16/019c65b61c0220f928ae4c494397496b.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     729000
+    ]
+   ]
+  },
+  {
+   "id": "b1bf69e1d86c46",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 595000,
+   "area": 95.0,
+   "land": 470.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-saint-cyr-sur-mer-95m2/r1947657",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/12/16/019b26cc98f09c1487f32e8f189edf43.png?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/12/16/019b26cc98f09c1487f32e8f189edf43.png?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2025/12/16/019b26cc994f717342f4e9970fa2b9be.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     595000
+    ]
+   ]
+  },
+  {
+   "id": "bbd4bdff217b04",
+   "city": "Cassis",
+   "price": 1975000,
+   "area": 185.0,
+   "land": 10700.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-cassis-185m2/r2139751",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/10/21/01a15f0e858a621291c94b39bec3d5c2.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/10/21/01a15f0e858a621291c94b39bec3d5c2.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/10/21/01a15f1697d5e6bcb6370d8dbdade408.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1975000
+    ]
+   ]
+  },
+  {
+   "id": "f7c47dd5fe6bac",
+   "city": "Cassis",
+   "price": 1499000,
+   "area": 230.0,
+   "land": 955.0,
+   "rooms": 12,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-12-pieces-cassis-230m2/r2102360",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/09/04/01a06b526721343947e59e3cefd580bb.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/09/04/01a06b526721343947e59e3cefd580bb.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/09/04/01a06b526692df038d7f4565ac5234b2.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1499000
+    ]
+   ]
+  },
+  {
+   "id": "001cb1f0d4f5d1",
+   "city": "Cassis",
+   "price": 2800000,
+   "area": 342.0,
+   "land": 22456.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-cassis-342m2/r2061310",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/07/02/019f23e9f3c53182773f7c9686826862.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/07/02/019f23e9f3c53182773f7c9686826862.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/07/03/019f28e327214c064b6abb1f1bdb1391.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2800000
+    ]
+   ]
+  },
+  {
+   "id": "f4d06e5544f8a4",
+   "city": "Cassis",
+   "price": 1100000,
+   "area": 157.0,
+   "land": 556.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-5-pieces-cassis-157m2/r1918389",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/01/09/019ba4cb455cb6388242916b87e3c48c.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/01/09/019ba4cb455cb6388242916b87e3c48c.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/01/10/019ba4ff3eba78a38c13885505ab3d35.png?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1100000
+    ]
+   ]
+  },
+  {
+   "id": "69aa7efeaac03f",
+   "city": "Cassis",
+   "price": 4500000,
+   "area": 280.0,
+   "land": 5600.0,
+   "rooms": 16,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-16-pieces-cassis-280m2/r1893705",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     4500000
+    ]
+   ]
+  },
+  {
+   "id": "52a53b74aa2747",
+   "city": "La Ciotat",
+   "price": 549000,
+   "area": 117.0,
+   "land": 623.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-ciotat-13600/34393225",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bab?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bab?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bb8?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bc1?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bcc?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bd4?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     549000
+    ]
+   ]
+  },
+  {
+   "id": "50ae70859fa8cc",
+   "city": "La Ciotat",
+   "price": 739000,
+   "area": 152.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/la-ciotat-13600/34369894",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34369894/x6b22ff8eae631?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34369894/x6b22ff8eae631?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34369894/x6b22ff8eae668?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34369894/x6b22ff8eae68f?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34369894/x6b22ff8eae6b3?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34369894/x6b22ff8eae6db?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     739000
+    ]
+   ]
+  },
+  {
+   "id": "105c6d7e274e39",
+   "city": "La Ciotat",
+   "price": 1240000,
+   "area": 136.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/la-ciotat-13600/34367327",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34367327/x6b2212fc34a50?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34367327/x6b2212fc34a50?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34367327/x6b2212fc34a59?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34367327/x6b2212fc34a5d?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34367327/x6b2212fc34a5f?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34367327/x6b2212fc34a61?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1240000
+    ]
+   ]
+  },
+  {
+   "id": "1a06383c9c72d8",
+   "city": "La Ciotat",
+   "price": 675000,
+   "area": 179.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-ciotat-13600/34364517",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34364517/x6b2169604198d?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34364517/x6b2169604198d?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34364517/x6b21696041991?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34364517/x6b21696041993?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34364517/x6b21696041995?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34364517/x6b21696041997?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     675000
     ]
    ]
   },
@@ -416,12 +2542,678 @@
    "src": "LeSiteImmo",
    "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-ciotat-13600/34348850",
    "photo": "https://www.lesiteimmo.com/api/listing-image/34348850/x6b1ddd3457aff?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34348850/x6b1ddd3457aff?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34348850/x6b1ddd3457b04?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34348850/x6b1ddd3457b06?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34348850/x6b1ddd3457b08?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34348850/x6b1ddd3457b09?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      468000
+    ]
+   ]
+  },
+  {
+   "id": "f6969af4b40eb0",
+   "city": "La Ciotat",
+   "price": 1240000,
+   "area": 140.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/la-ciotat-13600/34318077",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34318077/x6b13ac34b08c6?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34318077/x6b13ac34b08c6?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34318077/x6b13ac34b08c9?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318077/x6b13ac34b08ca?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318077/x6b13ac34b08cb?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318077/x6b13ac34b08cc?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1240000
+    ]
+   ]
+  },
+  {
+   "id": "4e40e09fd5ded1",
+   "city": "La Ciotat",
+   "price": 770000,
+   "area": 118.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/la-ciotat-13600/34315135",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34315135/x6b132514262b9?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34315135/x6b132514262b9?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34315135/x6b132514262c5?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34315135/x6b132514262ce?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34315135/x6b132514262d7?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34315135/x6b132514262df?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     770000
+    ]
+   ]
+  },
+  {
+   "id": "0edfc69f9a19aa",
+   "city": "Ceyreste",
+   "price": 1450000,
+   "area": 170.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Piscine",
+    "Vue mer"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/ceyreste-13600/34373210",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e6937fd9?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e6937fd9?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e6937fe6?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e6937ff3?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e6937ffe?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e693800f?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1450000
+    ]
+   ]
+  },
+  {
+   "id": "e420ab24db57b9",
+   "city": "Ceyreste",
+   "price": 2490000,
+   "area": 356.0,
+   "land": 0.0,
+   "rooms": 8,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/ceyreste-13600/34369087",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34369087/x6b22acbc83a5c?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34369087/x6b22acbc83a5c?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2490000
+    ]
+   ]
+  },
+  {
+   "id": "ddee28d91f9c13",
+   "city": "Ceyreste",
+   "price": 996000,
+   "area": 150.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/ceyreste-13600/34331485",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34331485/x6b1961c0b40a7?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34331485/x6b1961c0b40a7?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34331485/x6b1961c0b40ab?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34331485/x6b1961c0b40b1?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34331485/x6b1961c0b40b3?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34331485/x6b1961c0b40b5?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     996000
+    ]
+   ]
+  },
+  {
+   "id": "b1b9c342553eec",
+   "city": "Ceyreste",
+   "price": 790000,
+   "area": 271.0,
+   "land": 0.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/ceyreste-13600/34272431",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34272431/x6b08b2cc164c6?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34272431/x6b08b2cc164c6?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34272431/x6b08b2cc164ca?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34272431/x6b08b2cc164cc?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34272431/x6b08b2cc164ce?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34272431/x6b08b2cc164d0?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     790000
+    ]
+   ]
+  },
+  {
+   "id": "4ae4be024e9cdc",
+   "city": "Ceyreste",
+   "price": 780000,
+   "area": 110.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/ceyreste-13600/34020605",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34020605/x6ac45e82e0cb5?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34020605/x6ac45e82e0cb5?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34020605/x6ac45e82e0cb7?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34020605/x6ac45e82e0cb8?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34020605/x6ac45e82e0cb9?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34020605/x6ac45e82e0cba?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     780000
+    ]
+   ]
+  },
+  {
+   "id": "01b3273c875003",
+   "city": "Ceyreste",
+   "price": 680000,
+   "area": 107.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/ceyreste-13600/33763872",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33763872/x6a99040a09b9c?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33763872/x6a99040a09b9c?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33763872/x6a99040a09b9e?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33763872/x6a99040a09b9f?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33763872/x6a99040a09ba0?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33763872/x6a99040a09ba1?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     680000
+    ]
+   ]
+  },
+  {
+   "id": "986053e183ef5d",
+   "city": "Ceyreste",
+   "price": 945000,
+   "area": 182.0,
+   "land": 1100.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/ceyreste-13600/33747027",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33747027/x6b146989d3587?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33747027/x6b146989d3587?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33747027/x6b146989d358b?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33747027/x6b146989d358d?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33747027/x6b146989d358f?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33747027/x6b146989d3590?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     945000
+    ]
+   ]
+  },
+  {
+   "id": "0586b6b9a0bc02",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1395000,
+   "area": 263.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/saint-cyr-sur-mer-83270/34402358",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acbe?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acbe?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acbf?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acc0?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acc1?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acc2?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1395000
+    ]
+   ]
+  },
+  {
+   "id": "91ba3f337e780b",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1595000,
+   "area": 246.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/saint-cyr-sur-mer-83270/34337342",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34337342/x6b1973716d344?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34337342/x6b1973716d344?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34337342/x6b1973716d351?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34337342/x6b1973716d35a?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34337342/x6b1973716d363?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34337342/x6b1973716d36c?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1595000
+    ]
+   ]
+  },
+  {
+   "id": "646ab4fa39b2ce",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1399000,
+   "area": 260.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/saint-cyr-sur-mer-83270/34318061",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1399000
+    ]
+   ]
+  },
+  {
+   "id": "c276af4e9b6ef1",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1850000,
+   "area": 380.0,
+   "land": 0.0,
+   "rooms": 16,
+   "kind": "house",
+   "tags": [
+    "Jardin"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-16pieces/saint-cyr-sur-mer-83270/34318059",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34318059/x6b13ac0044ad7?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34318059/x6b13ac0044ad7?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1850000
+    ]
+   ]
+  },
+  {
+   "id": "bf3c648cf52b58",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 2490000,
+   "area": 300.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/saint-cyr-sur-mer-83270/34318058",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2490000
+    ]
+   ]
+  },
+  {
+   "id": "35f9d11ae00cc2",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 1100000,
+   "area": 300.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/saint-cyr-sur-mer-83270/34318051",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34318051/x6b13abcd9ed35?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34318051/x6b13abcd9ed35?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34318051/x6b13abcd9ed37?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318051/x6b13abcd9ed38?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318051/x6b13abcd9ed39?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34318051/x6b13abcd9ed3a?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1100000
+    ]
+   ]
+  },
+  {
+   "id": "e3948e8bfd4318",
+   "city": "Roquefort-la-Bédoule",
+   "price": 525000,
+   "area": 83.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "new",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Exposition sud"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/roquefort-la-bedoule-13830/33836084",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e2083a?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e2083a?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e2083e?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e20840?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e20842?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e20843?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     525000
+    ]
+   ]
+  },
+  {
+   "id": "8a80c425858547",
+   "city": "Roquefort-la-Bédoule",
+   "price": 990000,
+   "area": 150.0,
+   "land": 2832.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Plain-pied",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/roquefort-la-bedoule-13830/33588847",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33588847/x6a9e7fa6e7909?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33588847/x6a9e7fa6e7909?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33588847/x6a9e7fa6e7919?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33588847/x6a9e7fa6e7922?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33588847/x6a9e7fa6e7929?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33588847/x6a9e7fa6e7931?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     990000
+    ]
+   ]
+  },
+  {
+   "id": "af9ec9e23dbc44",
+   "city": "Roquefort-la-Bédoule",
+   "price": 695000,
+   "area": 192.0,
+   "land": 0.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/roquefort-la-bedoule-13830/33236230",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33236230/x6a86bd752bc5f?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33236230/x6a86bd752bc5f?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33236230/x6a86bd752bc6e?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33236230/x6a86bd752bc76?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33236230/x6a86bd752bc7d?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33236230/x6a86bd752bc83?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     695000
+    ]
+   ]
+  },
+  {
+   "id": "0f1877e2c19b84",
+   "city": "Ceyreste",
+   "price": 2980000,
+   "area": 258.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/ceyreste-13600/32933209",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2980000
+    ]
+   ]
+  },
+  {
+   "id": "6b01fbf1c4bd05",
+   "city": "La Ciotat",
+   "price": 2990000,
+   "area": 260.0,
+   "land": 0.0,
+   "rooms": 11,
+   "kind": "house",
+   "tags": [
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-11pieces/la-ciotat-13600/31599187",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2990000
+    ]
+   ]
+  },
+  {
+   "id": "341b1ff3a166e7",
+   "city": "Ceyreste",
+   "price": 645000,
+   "area": 140.0,
+   "land": 1100.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement",
+    "Plain-pied"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-6pieces/ceyreste-13600/30778059",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/30778059/x69c6694fc13a2?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/30778059/x69c6694fc13a2?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/30778059/x69c6694fc13b4?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/30778059/x69c6694fc13bd?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/30778059/x69c6694fc13c5?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/30778059/x69c6694fc13cd?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     645000
     ]
    ]
   },
@@ -443,12 +3235,289 @@
    "src": "LeSiteImmo",
    "url": "https://www.lesiteimmo.com/acheter/maison-2pieces/ceyreste-13600/31109313",
    "photo": "https://www.lesiteimmo.com/api/listing-image/31109313/x6870932cb2731?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/31109313/x6870932cb2731?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/31109313/x6870932cb2737?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31109313/x6870932cb2739?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31109313/x6870932cb273b?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      336000
+    ]
+   ]
+  },
+  {
+   "id": "1d5602faead121",
+   "city": "Ceyreste",
+   "price": 770000,
+   "area": 151.0,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-4pieces/ceyreste-13600/33643687",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33643687/x6a6df3b4b7ac3?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33643687/x6a6df3b4b7ac3?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33643687/x6a6df3b4b7ad6?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33643687/x6a6df3b4b7adf?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33643687/x6a6df3b4b7ae7?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33643687/x6a6df3b4b7aee?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     770000
+    ]
+   ]
+  },
+  {
+   "id": "40908676fed84e",
+   "city": "Cassis",
+   "price": 1975000,
+   "area": 185.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/cassis-13260/34097788",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b243?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b243?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b24c?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b24f?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b251?w=768&h=576&q=70",
+    "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b252?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1975000
+    ]
+   ]
+  },
+  {
+   "id": "4f09a59043db2d",
+   "city": "Cassis",
+   "price": 8900000,
+   "area": 180.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-5pieces/cassis-13260/34093037",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     8900000
+    ]
+   ]
+  },
+  {
+   "id": "3942468f036de4",
+   "city": "Cassis",
+   "price": 1550000,
+   "area": 258.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/cassis-13260/34008654",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/34008654/x6ac0355b259bb?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/34008654/x6ac0355b259bb?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/34008654/x6ac0355b259bf?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34008654/x6ac0355b259c2?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34008654/x6ac0355b259c3?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/34008654/x6ac0355b259c5?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1550000
+    ]
+   ]
+  },
+  {
+   "id": "0b7a7dc282285a",
+   "city": "Cassis",
+   "price": 1499000,
+   "area": 230.0,
+   "land": 0.0,
+   "rooms": 12,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-12pieces/cassis-13260/33776184",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33776184/x6a9c05a193284?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33776184/x6a9c05a193284?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33776184/x6a9c05a1932b3?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33776184/x6a9c05a1932d5?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33776184/x6a9c05a1932f3?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33776184/x6a9c05a193311?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     1499000
+    ]
+   ]
+  },
+  {
+   "id": "b58e7a0d0e486f",
+   "city": "Cassis",
+   "price": 699000,
+   "area": 68.0,
+   "land": 0.0,
+   "rooms": 3,
+   "kind": "house",
+   "tags": [
+    "Jardin"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-3pieces/cassis-13260/33682516",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33682516/x6a9b1d023420b?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33682516/x6a9b1d023420b?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/33682516/x6a9b1d023420f?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33682516/x6a9b1d0234211?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33682516/x6a9b1d0234213?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/33682516/x6a9b1d0234215?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     699000
+    ]
+   ]
+  },
+  {
+   "id": "3475871f8868ec",
+   "city": "Cassis",
+   "price": 3118000,
+   "area": 300.0,
+   "land": 0.0,
+   "rooms": 9,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-9pieces/cassis-13260/33678287",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33678287/x6a7b7d3c57724?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33678287/x6a7b7d3c57724?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     3118000
+    ]
+   ]
+  },
+  {
+   "id": "93a7b6b5f5e94e",
+   "city": "Cassis",
+   "price": 2790000,
+   "area": 227.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/cassis-13260/33640540",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33640540/x6a6cfc088e62a?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33640540/x6a6cfc088e62a?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2790000
+    ]
+   ]
+  },
+  {
+   "id": "d8d6dece3b822d",
+   "city": "Cassis",
+   "price": 2480000,
+   "area": 240.0,
+   "land": 0.0,
+   "rooms": 8,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-8pieces/cassis-13260/33554596",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/33554596/x6b1aa7de31062?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/33554596/x6b1aa7de31062?w=768&h=576&q=70"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     2480000
     ]
    ]
   },
@@ -466,6 +3535,9 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/la-ciotat-13600/256894032",
    "photo": "https://files.lalliance.fr/ubiflow/363ef96f1c2fc3b1b9d0fc465a97be6cceb561df.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/ubiflow/363ef96f1c2fc3b1b9d0fc465a97be6cceb561df.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -487,12 +3559,39 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/ceyreste-13600/349944689",
    "photo": "https://files.lalliance.fr/entities/daa96cf6cb5b871bbbabad745135a3cbf97717b8.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/daa96cf6cb5b871bbbabad745135a3cbf97717b8.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      360000
+    ]
+   ]
+  },
+  {
+   "id": "ec28bf4f10d500",
+   "city": "Ceyreste",
+   "price": 559000,
+   "area": 96.0,
+   "land": 872.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/ceyreste-13600/349944690",
+   "photo": "https://files.lalliance.fr/entities/5423be435d3f35779e90bac9f2f80d92e00031b8.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/5423be435d3f35779e90bac9f2f80d92e00031b8.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     559000
     ]
    ]
   },
@@ -510,6 +3609,9 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155163",
    "photo": "https://files.lalliance.fr/entities/aa8cc95c8dfddfc1feb3031ce3c3781f8ecceeb9.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/aa8cc95c8dfddfc1feb3031ce3c3781f8ecceeb9.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -533,6 +3635,9 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155165",
    "photo": "https://files.lalliance.fr/entities/a2eab99cc658f31aa4b77bafcd3a69bfca8ece69.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/a2eab99cc658f31aa4b77bafcd3a69bfca8ece69.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -556,12 +3661,39 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155166",
    "photo": "https://files.lalliance.fr/entities/3c12d11e4cce7f3d6b7f743eb7659183370cdbe9.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/3c12d11e4cce7f3d6b7f743eb7659183370cdbe9.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
     [
      "2026-12-27",
      499000
+    ]
+   ]
+  },
+  {
+   "id": "08cf5ae9cfad49",
+   "city": "Roquefort-la-Bédoule",
+   "price": 550000,
+   "area": 110.0,
+   "land": 526.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/bouches-du-rhone-13/roquefort-la-bedoule-13830/336155164",
+   "photo": "https://files.lalliance.fr/entities/69a505f067154a5b5fd6fa75a60db63820fe0554.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/entities/69a505f067154a5b5fd6fa75a60db63820fe0554.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     550000
     ]
    ]
   },
@@ -579,6 +3711,9 @@
    "src": "Terrain Construction",
    "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118275",
    "photo": "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg"
+   ],
    "first": "2026-12-27",
    "seen": "2026-12-27",
    "history": [
@@ -608,6 +3743,158 @@
     [
      "2026-12-27",
      480000
+    ]
+   ]
+  },
+  {
+   "id": "f08c1a11cc1983",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 515000,
+   "area": 0,
+   "land": 2447.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118289",
+   "photo": "",
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     515000
+    ]
+   ]
+  },
+  {
+   "id": "f1d2f8b3387e91",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 654000,
+   "area": 0.0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118221",
+   "photo": "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     654000
+    ]
+   ]
+  },
+  {
+   "id": "097c1fa444d1c3",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 695000,
+   "area": 0.0,
+   "land": 2000.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118210",
+   "photo": "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     695000
+    ]
+   ]
+  },
+  {
+   "id": "6c1e9291b19d32",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 787000,
+   "area": 0.0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118215",
+   "photo": "https://files.lalliance.fr/vitahome/8d648aee83388c77b4e05cefe369000ca37a723d.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/8d648aee83388c77b4e05cefe369000ca37a723d.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     787000
+    ]
+   ]
+  },
+  {
+   "id": "2beeabce9fc827",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 839500,
+   "area": 0.0,
+   "land": 2447.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/350118229",
+   "photo": "https://files.lalliance.fr/vitahome/1051f23f0b92467435c98e61e34d1a38ec29605d.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/1051f23f0b92467435c98e61e34d1a38ec29605d.jpeg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     839500
+    ]
+   ]
+  },
+  {
+   "id": "103ad8bee9a7e3",
+   "city": "La Ciotat",
+   "price": 770000,
+   "area": 82.6,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [],
+   "src": "Century 21",
+   "url": "https://www.century21.fr/trouver_logement/detail/16937816918/",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg",
+   "photos": [
+    "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-27",
+   "history": [
+    [
+     "2026-12-27",
+     770000
     ]
    ]
   }
