@@ -1,11 +1,11 @@
 {
- "time": "2026-12-28T12:44+01:00",
+ "time": "2026-12-29T01:13+01:00",
  "start": "2026-12-27",
  "status": {
   "Orpi": 5,
   "iad": 5,
   "LeSiteImmo": 5,
-  "Terrain Construction": 5,
+  "Terrain Construction": 0,
   "SeLoger": 0,
   "Century 21": 1
  },
@@ -40,7 +40,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -72,7 +72,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -104,7 +104,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -135,7 +135,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -166,7 +166,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -197,7 +197,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -229,7 +229,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -260,7 +260,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -291,7 +291,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -324,7 +324,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -355,7 +355,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -386,7 +386,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -418,7 +418,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -464,7 +464,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -508,7 +508,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -553,7 +553,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -592,7 +592,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -629,7 +629,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -669,7 +669,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -700,7 +700,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -735,7 +735,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -779,7 +779,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -824,7 +824,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -863,7 +863,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -906,7 +906,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -943,7 +943,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -988,7 +988,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1034,7 +1034,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1073,7 +1073,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1113,7 +1113,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1155,11 +1155,40 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
      447000
+    ]
+   ]
+  },
+  {
+   "id": "ff211686d35259",
+   "city": "La Ciotat",
+   "price": 1090000,
+   "area": 167.0,
+   "land": 536.0,
+   "rooms": 6,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-6-pieces-la-ciotat-167m2/r2175511",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/12/14/01a274ff2ec339022b806e793e9d8059.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/12/14/01a274ff2ec339022b806e793e9d8059.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/12/14/01a274ff24d9140e2c5671c25cba061e.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-29",
+   "seen": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     1090000
     ]
    ]
   },
@@ -1184,7 +1213,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/08/27/0198eb7474641cffa0ee259d62407c21.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1211,7 +1240,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-11/product-2236068-2.jpg?ts=202611250915&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1242,7 +1271,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-3.jpg?ts=202611241123&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1270,7 +1299,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/11/01a1c9d4b50b6cb253f8f2940205c1ae.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1299,7 +1328,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed3868723f1a8165f380605d60.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1327,7 +1356,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/04/01a1a7eab24f73a052a23cb13cbce519.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1357,7 +1386,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/12/01a1cf1223e77821af13dcc52c3564d1.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1385,7 +1414,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/07/01a1168ffaee734d75f4a8ffc6ce5c9f.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1411,7 +1440,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-3.jpg?ts=202609280857&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1440,7 +1469,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d74db39f43f886aa40b7815810ac.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1470,7 +1499,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-3.jpg?ts=202610221123&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1498,7 +1527,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2175100-1.jpg?ts=202609101539&format=auto&width=600"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1527,7 +1556,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/05/01a0703d66bf75c9c660e8575bfb922f.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1557,7 +1586,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba62aeecdfbf8fbfb58d8daaaaa.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1586,7 +1615,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-3.jpg?ts=202607031140&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1615,7 +1644,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-3.jpg?ts=202607021401&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1644,7 +1673,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7d005e0e82803809014984e7f49.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1674,7 +1703,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/05/22/019e5118ce25d3734081e078c9bb347d.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1703,7 +1732,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/12/03/019ae4ea8ff39c33ed075a816a61c334.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1732,11 +1761,39 @@
     "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-3.jpg?ts=202103031854&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
      660000
+    ]
+   ]
+  },
+  {
+   "id": "12f15b736bb93a",
+   "city": "Ceyreste",
+   "price": 850000,
+   "area": 212.0,
+   "land": 759.0,
+   "rooms": 9,
+   "kind": "house",
+   "tags": [
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-9-pieces-ceyreste-212m2/r2183441",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/12/28/01a2bcd95da724e1dc87fbb73d315820.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/12/28/01a2bcd95da724e1dc87fbb73d315820.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/12/28/01a2bcd97241471e7c0ff69834a108f6.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-29",
+   "seen": "2026-12-29",
+   "history": [
+    [
+     "2026-12-29",
+     850000
     ]
    ]
   },
@@ -1761,7 +1818,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a283555889b8d828cc36b9bce82861.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1790,7 +1847,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebb01983e313316d754fd9355e77f.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1820,7 +1877,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d854158ff33810dc2c848545bb56.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1850,7 +1907,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/11/019ff148450b1a1a5f661d76b058cbe4.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1879,7 +1936,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/07/15/019f671fabcbbc1ff3fd7a43a71b2514.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1907,7 +1964,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c89b3f785fdcae2445871e1f7.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1936,7 +1993,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/02/23/019c89bb4fd6d82b68693f98eac23213.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1965,7 +2022,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/06/01a1b1223d502996f65f8fb530a4cc8c.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -1990,7 +2047,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a1693b697f069038370e910873b45c.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2019,7 +2076,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a16820889023585e7e8799450a1ad4.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2048,7 +2105,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/12/01a12edab88b69b846df01f62129e494.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2076,7 +2133,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d40354fbfc5521bc9d8e490ce6ab.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2106,7 +2163,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-3.jpg?ts=202610191152&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2133,7 +2190,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/22/01a02a24c152e889f49aab150b16e131.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2162,7 +2219,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/22/01a0c971df23f919e7a9cae54b967193.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2192,7 +2249,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/07/13/019f5ab1f1c20f76a81fcc9dbefce5d1.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2220,7 +2277,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/05/29/019e743d5710a99a4f38e6a26c3a0996.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2250,7 +2307,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/17/019ed6cde390f2ad627f21b249c246e7.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2278,7 +2335,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebcafdf496f719499219c2986c259.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2308,7 +2365,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/02/16/019c65b61c0220f928ae4c494397496b.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2337,7 +2394,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/12/16/019b26cc994f717342f4e9970fa2b9be.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2366,7 +2423,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2394,7 +2451,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/21/01a15f1697d5e6bcb6370d8dbdade408.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2423,7 +2480,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/04/01a06b526692df038d7f4565ac5234b2.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2450,7 +2507,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/07/03/019f28e327214c064b6abb1f1bdb1391.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2480,7 +2537,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/01/10/019ba4ff3eba78a38c13885505ab3d35.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2512,7 +2569,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bd4?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2544,7 +2601,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2577,7 +2634,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2609,7 +2666,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2644,7 +2701,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2675,7 +2732,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2708,7 +2765,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2740,7 +2797,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e693800f?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2774,7 +2831,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2806,7 +2863,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2838,7 +2895,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2871,7 +2928,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2905,7 +2962,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2938,7 +2995,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -2970,7 +3027,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acc2?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3003,7 +3060,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3029,9 +3086,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70"
    ],
-   "attempt": "2026-12-28T12:44+01:00",
+   "attempt": "2026-12-29T01:13+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3062,7 +3119,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3088,9 +3145,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70"
    ],
-   "attempt": "2026-12-28T12:44+01:00",
+   "attempt": "2026-12-29T01:13+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3123,7 +3180,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3156,7 +3213,7 @@
     "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e20843?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3191,7 +3248,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3224,7 +3281,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3258,7 +3315,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3290,7 +3347,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3323,7 +3380,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3357,7 +3414,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3389,7 +3446,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b252?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3415,9 +3472,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70"
    ],
-   "attempt": "2026-12-28T12:44+01:00",
+   "attempt": "2026-12-29T01:13+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3449,7 +3506,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3482,7 +3539,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3513,7 +3570,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3545,7 +3602,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3577,7 +3634,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
@@ -3610,11 +3667,35 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "history": [
     [
      "2026-12-27",
      2480000
+    ]
+   ]
+  },
+  {
+   "id": "103ad8bee9a7e3",
+   "city": "La Ciotat",
+   "price": 770000,
+   "area": 82.6,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [],
+   "src": "Century 21",
+   "url": "https://www.century21.fr/trouver_logement/detail/16937816918/",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg",
+   "photos": [
+    "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2026-12-29",
+   "history": [
+    [
+     "2026-12-27",
+     770000
     ]
    ]
   },
@@ -3968,30 +4049,6 @@
     [
      "2026-12-27",
      839500
-    ]
-   ]
-  },
-  {
-   "id": "103ad8bee9a7e3",
-   "city": "La Ciotat",
-   "price": 770000,
-   "area": 82.6,
-   "land": 0.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [],
-   "src": "Century 21",
-   "url": "https://www.century21.fr/trouver_logement/detail/16937816918/",
-   "photo": "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg",
-   "photos": [
-    "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
-   ],
-   "first": "2026-12-27",
-   "seen": "2026-12-28",
-   "history": [
-    [
-     "2026-12-27",
-     770000
     ]
    ]
   },
