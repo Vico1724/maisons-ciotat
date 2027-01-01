@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T12:17+01:00",
+ "time": "2027-01-01T22:43+01:00",
  "start": "2026-12-27",
  "status": {
   "Orpi": 5,
@@ -2328,35 +2328,6 @@
    ]
   },
   {
-   "id": "69aa7efeaac03f",
-   "city": "Cassis",
-   "price": 4500000,
-   "area": 280.0,
-   "land": 5600.0,
-   "rooms": 16,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse",
-    "Piscine",
-    "Garage"
-   ],
-   "src": "iad",
-   "url": "https://www.iadfrance.fr/annonce/maison-vente-16-pieces-cassis-280m2/r1893705",
-   "photo": "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600",
-   "photos": [
-    "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
-   ],
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     4500000
-    ]
-   ]
-  },
-  {
    "id": "bbd4bdff217b04",
    "city": "Cassis",
    "price": 1975000,
@@ -2467,6 +2438,35 @@
     [
      "2026-12-27",
      1100000
+    ]
+   ]
+  },
+  {
+   "id": "69aa7efeaac03f",
+   "city": "Cassis",
+   "price": 4500000,
+   "area": 280.0,
+   "land": 5600.0,
+   "rooms": 16,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-16-pieces-cassis-280m2/r1893705",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
+   ],
+   "first": "2026-12-27",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2026-12-27",
+     4500000
     ]
    ]
   },
@@ -3041,7 +3041,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T12:17+01:00",
+   "attempt": "2027-01-01T22:43+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-01",
    "history": [
@@ -3100,7 +3100,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T12:17+01:00",
+   "attempt": "2027-01-01T22:43+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-01",
    "history": [
@@ -3212,6 +3212,72 @@
    ]
   },
   {
+   "id": "0f1877e2c19b84",
+   "city": "Ceyreste",
+   "price": 2980000,
+   "area": 258.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/ceyreste-13600/32933209",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4fee?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff1?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff5?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff8?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2026-12-27",
+     2980000
+    ]
+   ]
+  },
+  {
+   "id": "6b01fbf1c4bd05",
+   "city": "La Ciotat",
+   "price": 2990000,
+   "area": 260.0,
+   "land": 0.0,
+   "rooms": 11,
+   "kind": "house",
+   "tags": [
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-11pieces/la-ciotat-13600/31599187",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee7?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee9?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eeb?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eed?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2026-12-27",
+     2990000
+    ]
+   ]
+  },
+  {
    "id": "341b1ff3a166e7",
    "city": "Ceyreste",
    "price": 645000,
@@ -3279,72 +3345,6 @@
    ]
   },
   {
-   "id": "0f1877e2c19b84",
-   "city": "Ceyreste",
-   "price": 2980000,
-   "area": 258.0,
-   "land": 0.0,
-   "rooms": 7,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse",
-    "Stationnement",
-    "Vue mer"
-   ],
-   "src": "LeSiteImmo",
-   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/ceyreste-13600/32933209",
-   "photo": "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
-   "photos": [
-    "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4fee?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff1?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff5?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff8?w=704&h=458&q=80"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     2980000
-    ]
-   ]
-  },
-  {
-   "id": "6b01fbf1c4bd05",
-   "city": "La Ciotat",
-   "price": 2990000,
-   "area": 260.0,
-   "land": 0.0,
-   "rooms": 11,
-   "kind": "house",
-   "tags": [
-    "Stationnement",
-    "Piscine"
-   ],
-   "src": "LeSiteImmo",
-   "url": "https://www.lesiteimmo.com/acheter/maison-11pieces/la-ciotat-13600/31599187",
-   "photo": "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
-   "photos": [
-    "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee7?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee9?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eeb?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eed?w=704&h=458&q=80"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     2990000
-    ]
-   ]
-  },
-  {
    "id": "40908676fed84e",
    "city": "Cassis",
    "price": 1975000,
@@ -3394,7 +3394,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T12:17+01:00",
+   "attempt": "2027-01-01T22:43+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-01",
    "history": [
@@ -3774,6 +3774,207 @@
    ]
   },
   {
+   "id": "452aac961f679b",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 419000,
+   "area": 0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395937",
+   "photo": "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg"
+   ],
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     419000
+    ]
+   ]
+  },
+  {
+   "id": "5d4ed74fe4febb",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 480000,
+   "area": 0,
+   "land": 2000.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395948",
+   "photo": "",
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     480000
+    ]
+   ]
+  },
+  {
+   "id": "915f8e4a3af342",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 515000,
+   "area": 0,
+   "land": 2447.0,
+   "rooms": 0,
+   "kind": "land",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395951",
+   "photo": "",
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     515000
+    ]
+   ]
+  },
+  {
+   "id": "1900fd31dbeff0",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 654000,
+   "area": 0.0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395885",
+   "photo": "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
+   ],
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     654000
+    ]
+   ]
+  },
+  {
+   "id": "2e4526d7a59f8a",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 695000,
+   "area": 0.0,
+   "land": 2000.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395874",
+   "photo": "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
+   ],
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     695000
+    ]
+   ]
+  },
+  {
+   "id": "91247ca43c4a31",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 787000,
+   "area": 0.0,
+   "land": 726.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Exposition sud"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395879",
+   "photo": "https://files.lalliance.fr/vitahome/8d648aee83388c77b4e05cefe369000ca37a723d.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/8d648aee83388c77b4e05cefe369000ca37a723d.jpeg"
+   ],
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     787000
+    ]
+   ]
+  },
+  {
+   "id": "5b950aca41165a",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 839500,
+   "area": 0.0,
+   "land": 2447.0,
+   "rooms": 0,
+   "kind": "project",
+   "tags": [
+    "Vue mer"
+   ],
+   "src": "Terrain Construction",
+   "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395893",
+   "photo": "https://files.lalliance.fr/vitahome/1051f23f0b92467435c98e61e34d1a38ec29605d.jpeg",
+   "photos": [
+    "https://files.lalliance.fr/vitahome/1051f23f0b92467435c98e61e34d1a38ec29605d.jpeg"
+   ],
+   "first": "2027-01-01",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2027-01-01",
+     839500
+    ]
+   ]
+  },
+  {
+   "id": "103ad8bee9a7e3",
+   "city": "La Ciotat",
+   "price": 770000,
+   "area": 82.6,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [],
+   "src": "Century 21",
+   "url": "https://www.century21.fr/trouver_logement/detail/16937816918/",
+   "photo": "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg",
+   "photos": [
+    "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
+   ],
+   "first": "2026-12-27",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2026-12-27",
+     770000
+    ]
+   ]
+  },
+  {
    "id": "748eed00621971",
    "city": "Saint-Cyr-sur-Mer",
    "price": 419000,
@@ -3947,30 +4148,6 @@
     [
      "2026-12-27",
      839500
-    ]
-   ]
-  },
-  {
-   "id": "103ad8bee9a7e3",
-   "city": "La Ciotat",
-   "price": 770000,
-   "area": 82.6,
-   "land": 0.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [],
-   "src": "Century 21",
-   "url": "https://www.century21.fr/trouver_logement/detail/16937816918/",
-   "photo": "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg",
-   "photos": [
-    "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
-   ],
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     770000
     ]
    ]
   }
