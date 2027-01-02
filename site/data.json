@@ -1,5 +1,5 @@
 {
- "time": "2027-01-02T04:31+01:00",
+ "time": "2027-01-02T15:37+01:00",
  "start": "2026-12-27",
  "status": {
   "Orpi": 5,
@@ -517,6 +517,153 @@
    ]
   },
   {
+   "id": "8d2d4de144e59e",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 685000,
+   "area": 148.0,
+   "land": 1796.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-745cc89d-e2da-49f0-9bd3-bc5313664e40/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3e3728c-f121-4f37-b282-50f44f9c4281.jpg?p=default&ci_url_encoded=1&ci_sign=a01b511ff828ec508b34580ecb409cd73be781c6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--638091df-9ea6-4b17-8b9c-ae01dd784bee.jpg?p=default&ci_url_encoded=1&ci_sign=ce92fbd5c1b571912bb4ba9977f1c174d56a4527",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--f4071d20-57a4-422b-96fa-05c06785e885.jpg?p=default&ci_url_encoded=1&ci_sign=c72c9c38edbddf4138a90cc865c38ff439a41ac6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--6a55e112-5932-478b-a07b-577c17758985.jpg?p=default&ci_url_encoded=1&ci_sign=b56f350b19e73ca15ffeaec703739527cac29649",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--70b8eb0d-4d4a-4137-9dd5-a118df6e1241.jpg?p=default&ci_url_encoded=1&ci_sign=687035542b0fbeea1b33ef5ace502e59f565affe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4639284c-9c5c-431d-8bdf-db72c5166f52.jpg?p=default&ci_url_encoded=1&ci_sign=d5fef249ff14983baa35efb332b4f4ee84d45f30",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--710bce35-1922-4260-94d6-164e9fc3059a.jpg?p=default&ci_url_encoded=1&ci_sign=7c2ef5ce706177495f42533e9d31508a61bcf5ed",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--3b37c9ce-5e7d-47a4-b8d6-32de0b1cc5fd.jpg?p=default&ci_url_encoded=1&ci_sign=60269ef5be04738d658c6f9b63083613facee4d3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3f286cb-066c-44ff-8615-444d540cfdcd.jpg?p=default&ci_url_encoded=1&ci_sign=93918cd9c97d0fa564f7c46fbad4488d84f8a6bf",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--1a014835-e799-4323-b18c-fb88d657fc38.jpg?p=default&ci_url_encoded=1&ci_sign=ee61d3d718710ac7bc72b99c98d48e2a3cbdce81",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--643e2b39-f078-491a-9faa-d864c378f175.jpg?p=default&ci_url_encoded=1&ci_sign=6d1d78c4723f0581dd3640c8ddfd0c3d8d4d9f80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     685000
+    ]
+   ]
+  },
+  {
+   "id": "4b21688618434c",
+   "city": "Ceyreste",
+   "price": 680000,
+   "area": 107.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-ceyreste-13600-bbde2b7e-156b-4fb7-8f43-089cbbba1054/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--8b639d9a-e9d7-46bc-8825-530291e0c569.jpg?p=default&ci_url_encoded=1&ci_sign=7788f688dbbb46be18b874734c7c0ee55fa1fe5e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--fbbd22b8-603a-4f99-86e3-14807501132f.jpg?p=default&ci_url_encoded=1&ci_sign=d1455dc89cab7ac26f42f08e266c4533ccc31675",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--9a0701cc-bc62-446a-928b-b1690d487299.jpg?p=default&ci_url_encoded=1&ci_sign=842e43b52bfab34dd2ef9de6c622c0f60cf2f292",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--f3064ead-02e0-44b7-9a78-ddbe61410f73.jpg?p=default&ci_url_encoded=1&ci_sign=b43a0f39679c874d764aa88a3a625c7a360aadab",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--194ed86a-ffe4-467a-a550-e6a9b48b0b47.jpg?p=default&ci_url_encoded=1&ci_sign=3018d2ee617e4471922691e64aa209f01e3d3243",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--51b9e053-4947-47f9-a276-b97b5a35a4d8.jpg?p=default&ci_url_encoded=1&ci_sign=691b4e7a7f064130c7a9d6987a95ca5206c0260a",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--825d9b38-215a-4885-bf77-8f588283cd88.jpg?p=default&ci_url_encoded=1&ci_sign=c4fe93a69c26ae43a09e1f88dc0b2d11e7415b25",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--59ca0c9e-61fe-4253-87dc-c7bbdf98f081.jpg?p=default&ci_url_encoded=1&ci_sign=524e61c7fc90412f83e2732d4645b0fa46275dbb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--bcfb8f34-e762-4117-bde8-4c3025b57202.jpg?p=default&ci_url_encoded=1&ci_sign=641347ddf639abb69508dd6df272435c57e94862",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--b4d9bfc9-891a-433e-b566-043c9629a545.jpg?p=default&ci_url_encoded=1&ci_sign=c4b2ca415e914495d1295305e1d71b5eca9ef316"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     680000
+    ]
+   ]
+  },
+  {
+   "id": "75127d778a0422",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 585000,
+   "area": 93.2,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-5628c40e-604c-4b57-82bc-fb81ccc374ec/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--772d683b-39d8-4419-93c1-961fd8d7de2f.jpg?p=default&ci_url_encoded=1&ci_sign=90a53dfa5535170e11cd9d031164690ced4f97ad",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--328f0572-795d-4925-a814-ab7c25c8eece.jpg?p=default&ci_url_encoded=1&ci_sign=54bad67fcdbb51edf1f4a428ff83cb38a57ce912",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0d7163fe-d2cf-463f-bb93-9557304bc35d.jpg?p=default&ci_url_encoded=1&ci_sign=03f6574f1d6f67eb34e6f85dedcda307508d47e7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--b0dfc207-fd1c-4dc6-97aa-a0c15af84b5d.jpg?p=default&ci_url_encoded=1&ci_sign=177419f080970b5a3718a3ede3a573e26bd3ec48",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--45af5a7e-2e5a-47d7-82d3-9b164d5e710a.jpg?p=default&ci_url_encoded=1&ci_sign=13eeeb9939aa716eaf2ca5baaf0e18a0e2484c0c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--5dae6753-3753-4f1e-a356-7255a6c1c7f8.jpg?p=default&ci_url_encoded=1&ci_sign=c1f73128611b1d0c7e2873c2d4b2fbe44d81c91f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--dea76855-86f7-45de-8c91-9a1f29c11b06.jpg?p=default&ci_url_encoded=1&ci_sign=8abd2503d07e1f1b0cc68c0f20246f207c24c8a8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--2434a78f-1bc9-4045-8012-59b1e7677b83.jpg?p=default&ci_url_encoded=1&ci_sign=08c1d0c936fa152fc3f678f0f42ecddc3a1e0411",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--d45ba959-f860-4ff4-a0a5-a0e9fc9c0a93.jpg?p=default&ci_url_encoded=1&ci_sign=9252e8bf95ecc77331a79009decbf9584fc83172",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--f68cf159-ed53-4ae9-bf66-14468b7a4999.jpg?p=default&ci_url_encoded=1&ci_sign=27e5150fede6a915ce600168c104d190f7f6cac7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--529a23ae-acac-49c0-a4cf-ccd5d226af28.jpg?p=default&ci_url_encoded=1&ci_sign=7c1722fe3a39e41d73708889c3b3ef611320ebfe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--e93d4752-d435-4149-8c36-308184e8fd6b.jpg?p=default&ci_url_encoded=1&ci_sign=27e981f434bcadedbb224a09009c8e58ac59ae25"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     585000
+    ]
+   ]
+  },
+  {
+   "id": "e0e9fdcb5c2158",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 863200,
+   "area": 155.9,
+   "land": 564.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-saint-cyr-sur-mer-83270-cb970350-db15-4a3c-9f72-986cb3e0f8b2/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--06a4b07d-1d74-42a2-8ac0-402701f33f94.jpg?p=default&ci_url_encoded=1&ci_sign=66cbf2c13c1ed552a39891a58d07f72322095fa3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--58616ba2-4200-4b57-a062-15b2960eace7.jpg?p=default&ci_url_encoded=1&ci_sign=ffb19f487255eadf8556078f5ed2cad5c296c0a6"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     863200
+    ]
+   ]
+  },
+  {
    "id": "61ba9e80694d4d",
    "city": "Ceyreste",
    "price": 219000,
@@ -676,153 +823,6 @@
     [
      "2026-12-27",
      360000
-    ]
-   ]
-  },
-  {
-   "id": "8d2d4de144e59e",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 685000,
-   "area": 148.0,
-   "land": 1796.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-745cc89d-e2da-49f0-9bd3-bc5313664e40/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3e3728c-f121-4f37-b282-50f44f9c4281.jpg?p=default&ci_url_encoded=1&ci_sign=a01b511ff828ec508b34580ecb409cd73be781c6",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--638091df-9ea6-4b17-8b9c-ae01dd784bee.jpg?p=default&ci_url_encoded=1&ci_sign=ce92fbd5c1b571912bb4ba9977f1c174d56a4527",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--f4071d20-57a4-422b-96fa-05c06785e885.jpg?p=default&ci_url_encoded=1&ci_sign=c72c9c38edbddf4138a90cc865c38ff439a41ac6",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--6a55e112-5932-478b-a07b-577c17758985.jpg?p=default&ci_url_encoded=1&ci_sign=b56f350b19e73ca15ffeaec703739527cac29649",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--70b8eb0d-4d4a-4137-9dd5-a118df6e1241.jpg?p=default&ci_url_encoded=1&ci_sign=687035542b0fbeea1b33ef5ace502e59f565affe",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4639284c-9c5c-431d-8bdf-db72c5166f52.jpg?p=default&ci_url_encoded=1&ci_sign=d5fef249ff14983baa35efb332b4f4ee84d45f30",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--710bce35-1922-4260-94d6-164e9fc3059a.jpg?p=default&ci_url_encoded=1&ci_sign=7c2ef5ce706177495f42533e9d31508a61bcf5ed",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--3b37c9ce-5e7d-47a4-b8d6-32de0b1cc5fd.jpg?p=default&ci_url_encoded=1&ci_sign=60269ef5be04738d658c6f9b63083613facee4d3",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3f286cb-066c-44ff-8615-444d540cfdcd.jpg?p=default&ci_url_encoded=1&ci_sign=93918cd9c97d0fa564f7c46fbad4488d84f8a6bf",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--1a014835-e799-4323-b18c-fb88d657fc38.jpg?p=default&ci_url_encoded=1&ci_sign=ee61d3d718710ac7bc72b99c98d48e2a3cbdce81",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--643e2b39-f078-491a-9faa-d864c378f175.jpg?p=default&ci_url_encoded=1&ci_sign=6d1d78c4723f0581dd3640c8ddfd0c3d8d4d9f80"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-02",
-   "history": [
-    [
-     "2026-12-27",
-     685000
-    ]
-   ]
-  },
-  {
-   "id": "4b21688618434c",
-   "city": "Ceyreste",
-   "price": 680000,
-   "area": 107.0,
-   "land": 0.0,
-   "rooms": 5,
-   "kind": "house",
-   "tags": [
-    "Terrasse"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t5-ceyreste-13600-bbde2b7e-156b-4fb7-8f43-089cbbba1054/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--8b639d9a-e9d7-46bc-8825-530291e0c569.jpg?p=default&ci_url_encoded=1&ci_sign=7788f688dbbb46be18b874734c7c0ee55fa1fe5e",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--fbbd22b8-603a-4f99-86e3-14807501132f.jpg?p=default&ci_url_encoded=1&ci_sign=d1455dc89cab7ac26f42f08e266c4533ccc31675",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--9a0701cc-bc62-446a-928b-b1690d487299.jpg?p=default&ci_url_encoded=1&ci_sign=842e43b52bfab34dd2ef9de6c622c0f60cf2f292",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--f3064ead-02e0-44b7-9a78-ddbe61410f73.jpg?p=default&ci_url_encoded=1&ci_sign=b43a0f39679c874d764aa88a3a625c7a360aadab",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--194ed86a-ffe4-467a-a550-e6a9b48b0b47.jpg?p=default&ci_url_encoded=1&ci_sign=3018d2ee617e4471922691e64aa209f01e3d3243",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--51b9e053-4947-47f9-a276-b97b5a35a4d8.jpg?p=default&ci_url_encoded=1&ci_sign=691b4e7a7f064130c7a9d6987a95ca5206c0260a",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--825d9b38-215a-4885-bf77-8f588283cd88.jpg?p=default&ci_url_encoded=1&ci_sign=c4fe93a69c26ae43a09e1f88dc0b2d11e7415b25",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--59ca0c9e-61fe-4253-87dc-c7bbdf98f081.jpg?p=default&ci_url_encoded=1&ci_sign=524e61c7fc90412f83e2732d4645b0fa46275dbb",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--bcfb8f34-e762-4117-bde8-4c3025b57202.jpg?p=default&ci_url_encoded=1&ci_sign=641347ddf639abb69508dd6df272435c57e94862",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--b4d9bfc9-891a-433e-b566-043c9629a545.jpg?p=default&ci_url_encoded=1&ci_sign=c4b2ca415e914495d1295305e1d71b5eca9ef316"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-02",
-   "history": [
-    [
-     "2026-12-27",
-     680000
-    ]
-   ]
-  },
-  {
-   "id": "75127d778a0422",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 585000,
-   "area": 93.2,
-   "land": 0.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [
-    "Terrasse",
-    "Stationnement"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-5628c40e-604c-4b57-82bc-fb81ccc374ec/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--772d683b-39d8-4419-93c1-961fd8d7de2f.jpg?p=default&ci_url_encoded=1&ci_sign=90a53dfa5535170e11cd9d031164690ced4f97ad",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--328f0572-795d-4925-a814-ab7c25c8eece.jpg?p=default&ci_url_encoded=1&ci_sign=54bad67fcdbb51edf1f4a428ff83cb38a57ce912",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0d7163fe-d2cf-463f-bb93-9557304bc35d.jpg?p=default&ci_url_encoded=1&ci_sign=03f6574f1d6f67eb34e6f85dedcda307508d47e7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--b0dfc207-fd1c-4dc6-97aa-a0c15af84b5d.jpg?p=default&ci_url_encoded=1&ci_sign=177419f080970b5a3718a3ede3a573e26bd3ec48",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--45af5a7e-2e5a-47d7-82d3-9b164d5e710a.jpg?p=default&ci_url_encoded=1&ci_sign=13eeeb9939aa716eaf2ca5baaf0e18a0e2484c0c",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--5dae6753-3753-4f1e-a356-7255a6c1c7f8.jpg?p=default&ci_url_encoded=1&ci_sign=c1f73128611b1d0c7e2873c2d4b2fbe44d81c91f",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--dea76855-86f7-45de-8c91-9a1f29c11b06.jpg?p=default&ci_url_encoded=1&ci_sign=8abd2503d07e1f1b0cc68c0f20246f207c24c8a8",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--2434a78f-1bc9-4045-8012-59b1e7677b83.jpg?p=default&ci_url_encoded=1&ci_sign=08c1d0c936fa152fc3f678f0f42ecddc3a1e0411",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--d45ba959-f860-4ff4-a0a5-a0e9fc9c0a93.jpg?p=default&ci_url_encoded=1&ci_sign=9252e8bf95ecc77331a79009decbf9584fc83172",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--f68cf159-ed53-4ae9-bf66-14468b7a4999.jpg?p=default&ci_url_encoded=1&ci_sign=27e5150fede6a915ce600168c104d190f7f6cac7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--529a23ae-acac-49c0-a4cf-ccd5d226af28.jpg?p=default&ci_url_encoded=1&ci_sign=7c1722fe3a39e41d73708889c3b3ef611320ebfe",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--e93d4752-d435-4149-8c36-308184e8fd6b.jpg?p=default&ci_url_encoded=1&ci_sign=27e981f434bcadedbb224a09009c8e58ac59ae25"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-02",
-   "history": [
-    [
-     "2026-12-27",
-     585000
-    ]
-   ]
-  },
-  {
-   "id": "e0e9fdcb5c2158",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 863200,
-   "area": 155.9,
-   "land": 564.0,
-   "rooms": 5,
-   "kind": "house",
-   "tags": [
-    "Terrasse",
-    "Stationnement",
-    "Piscine"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t5-saint-cyr-sur-mer-83270-cb970350-db15-4a3c-9f72-986cb3e0f8b2/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--06a4b07d-1d74-42a2-8ac0-402701f33f94.jpg?p=default&ci_url_encoded=1&ci_sign=66cbf2c13c1ed552a39891a58d07f72322095fa3",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--58616ba2-4200-4b57-a062-15b2960eace7.jpg?p=default&ci_url_encoded=1&ci_sign=ffb19f487255eadf8556078f5ed2cad5c296c0a6"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-02",
-   "history": [
-    [
-     "2026-12-27",
-     863200
     ]
    ]
   },
@@ -2299,6 +2299,35 @@
    ]
   },
   {
+   "id": "69aa7efeaac03f",
+   "city": "Cassis",
+   "price": 4500000,
+   "area": 280.0,
+   "land": 5600.0,
+   "rooms": 16,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine",
+    "Garage"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-16-pieces-cassis-280m2/r1893705",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
+   ],
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     4500000
+    ]
+   ]
+  },
+  {
    "id": "bbd4bdff217b04",
    "city": "Cassis",
    "price": 1975000,
@@ -2409,35 +2438,6 @@
     [
      "2026-12-27",
      1100000
-    ]
-   ]
-  },
-  {
-   "id": "69aa7efeaac03f",
-   "city": "Cassis",
-   "price": 4500000,
-   "area": 280.0,
-   "land": 5600.0,
-   "rooms": 16,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse",
-    "Piscine",
-    "Garage"
-   ],
-   "src": "iad",
-   "url": "https://www.iadfrance.fr/annonce/maison-vente-16-pieces-cassis-280m2/r1893705",
-   "photo": "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600",
-   "photos": [
-    "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
-   ],
-   "first": "2026-12-27",
-   "seen": "2027-01-02",
-   "history": [
-    [
-     "2026-12-27",
-     4500000
     ]
    ]
   },
@@ -3012,7 +3012,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-02T04:31+01:00",
+   "attempt": "2027-01-02T15:37+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-02",
    "history": [
@@ -3071,7 +3071,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-02T04:31+01:00",
+   "attempt": "2027-01-02T15:37+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-02",
    "history": [
@@ -3365,7 +3365,7 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-02T04:31+01:00",
+   "attempt": "2027-01-02T15:37+01:00",
    "first": "2026-12-27",
    "seen": "2027-01-02",
    "history": [
