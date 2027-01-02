@@ -1,5 +1,5 @@
 {
- "time": "2027-01-01T22:43+01:00",
+ "time": "2027-01-02T04:31+01:00",
  "start": "2026-12-27",
  "status": {
   "Orpi": 5,
@@ -40,7 +40,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -72,7 +72,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -104,7 +104,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -135,7 +135,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -166,7 +166,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -197,7 +197,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -229,7 +229,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -260,7 +260,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -291,7 +291,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -324,7 +324,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -355,7 +355,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -386,7 +386,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -418,7 +418,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -464,7 +464,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -508,158 +508,11 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
      1690000
-    ]
-   ]
-  },
-  {
-   "id": "4b21688618434c",
-   "city": "Ceyreste",
-   "price": 680000,
-   "area": 107.0,
-   "land": 0.0,
-   "rooms": 5,
-   "kind": "house",
-   "tags": [
-    "Terrasse"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t5-ceyreste-13600-bbde2b7e-156b-4fb7-8f43-089cbbba1054/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--8b639d9a-e9d7-46bc-8825-530291e0c569.jpg?p=default&ci_url_encoded=1&ci_sign=7788f688dbbb46be18b874734c7c0ee55fa1fe5e",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--fbbd22b8-603a-4f99-86e3-14807501132f.jpg?p=default&ci_url_encoded=1&ci_sign=d1455dc89cab7ac26f42f08e266c4533ccc31675",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--9a0701cc-bc62-446a-928b-b1690d487299.jpg?p=default&ci_url_encoded=1&ci_sign=842e43b52bfab34dd2ef9de6c622c0f60cf2f292",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--f3064ead-02e0-44b7-9a78-ddbe61410f73.jpg?p=default&ci_url_encoded=1&ci_sign=b43a0f39679c874d764aa88a3a625c7a360aadab",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--194ed86a-ffe4-467a-a550-e6a9b48b0b47.jpg?p=default&ci_url_encoded=1&ci_sign=3018d2ee617e4471922691e64aa209f01e3d3243",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--51b9e053-4947-47f9-a276-b97b5a35a4d8.jpg?p=default&ci_url_encoded=1&ci_sign=691b4e7a7f064130c7a9d6987a95ca5206c0260a",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--825d9b38-215a-4885-bf77-8f588283cd88.jpg?p=default&ci_url_encoded=1&ci_sign=c4fe93a69c26ae43a09e1f88dc0b2d11e7415b25",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--59ca0c9e-61fe-4253-87dc-c7bbdf98f081.jpg?p=default&ci_url_encoded=1&ci_sign=524e61c7fc90412f83e2732d4645b0fa46275dbb",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--bcfb8f34-e762-4117-bde8-4c3025b57202.jpg?p=default&ci_url_encoded=1&ci_sign=641347ddf639abb69508dd6df272435c57e94862",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--b4d9bfc9-891a-433e-b566-043c9629a545.jpg?p=default&ci_url_encoded=1&ci_sign=c4b2ca415e914495d1295305e1d71b5eca9ef316"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     680000
-    ]
-   ]
-  },
-  {
-   "id": "75127d778a0422",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 585000,
-   "area": 93.2,
-   "land": 0.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [
-    "Terrasse",
-    "Stationnement"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-5628c40e-604c-4b57-82bc-fb81ccc374ec/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--772d683b-39d8-4419-93c1-961fd8d7de2f.jpg?p=default&ci_url_encoded=1&ci_sign=90a53dfa5535170e11cd9d031164690ced4f97ad",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--328f0572-795d-4925-a814-ab7c25c8eece.jpg?p=default&ci_url_encoded=1&ci_sign=54bad67fcdbb51edf1f4a428ff83cb38a57ce912",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0d7163fe-d2cf-463f-bb93-9557304bc35d.jpg?p=default&ci_url_encoded=1&ci_sign=03f6574f1d6f67eb34e6f85dedcda307508d47e7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--b0dfc207-fd1c-4dc6-97aa-a0c15af84b5d.jpg?p=default&ci_url_encoded=1&ci_sign=177419f080970b5a3718a3ede3a573e26bd3ec48",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--45af5a7e-2e5a-47d7-82d3-9b164d5e710a.jpg?p=default&ci_url_encoded=1&ci_sign=13eeeb9939aa716eaf2ca5baaf0e18a0e2484c0c",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--5dae6753-3753-4f1e-a356-7255a6c1c7f8.jpg?p=default&ci_url_encoded=1&ci_sign=c1f73128611b1d0c7e2873c2d4b2fbe44d81c91f",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--dea76855-86f7-45de-8c91-9a1f29c11b06.jpg?p=default&ci_url_encoded=1&ci_sign=8abd2503d07e1f1b0cc68c0f20246f207c24c8a8",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--2434a78f-1bc9-4045-8012-59b1e7677b83.jpg?p=default&ci_url_encoded=1&ci_sign=08c1d0c936fa152fc3f678f0f42ecddc3a1e0411",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--d45ba959-f860-4ff4-a0a5-a0e9fc9c0a93.jpg?p=default&ci_url_encoded=1&ci_sign=9252e8bf95ecc77331a79009decbf9584fc83172",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--f68cf159-ed53-4ae9-bf66-14468b7a4999.jpg?p=default&ci_url_encoded=1&ci_sign=27e5150fede6a915ce600168c104d190f7f6cac7",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--529a23ae-acac-49c0-a4cf-ccd5d226af28.jpg?p=default&ci_url_encoded=1&ci_sign=7c1722fe3a39e41d73708889c3b3ef611320ebfe",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--e93d4752-d435-4149-8c36-308184e8fd6b.jpg?p=default&ci_url_encoded=1&ci_sign=27e981f434bcadedbb224a09009c8e58ac59ae25"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     585000
-    ]
-   ]
-  },
-  {
-   "id": "e0e9fdcb5c2158",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 863200,
-   "area": 155.9,
-   "land": 564.0,
-   "rooms": 5,
-   "kind": "house",
-   "tags": [
-    "Terrasse",
-    "Stationnement",
-    "Piscine"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t5-saint-cyr-sur-mer-83270-cb970350-db15-4a3c-9f72-986cb3e0f8b2/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--06a4b07d-1d74-42a2-8ac0-402701f33f94.jpg?p=default&ci_url_encoded=1&ci_sign=66cbf2c13c1ed552a39891a58d07f72322095fa3",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--58616ba2-4200-4b57-a062-15b2960eace7.jpg?p=default&ci_url_encoded=1&ci_sign=ffb19f487255eadf8556078f5ed2cad5c296c0a6"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     863200
-    ]
-   ]
-  },
-  {
-   "id": "8d2d4de144e59e",
-   "city": "Saint-Cyr-sur-Mer",
-   "price": 685000,
-   "area": 148.0,
-   "land": 1796.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse"
-   ],
-   "src": "Orpi",
-   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-745cc89d-e2da-49f0-9bd3-bc5313664e40/",
-   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
-   "photos": [
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3e3728c-f121-4f37-b282-50f44f9c4281.jpg?p=default&ci_url_encoded=1&ci_sign=a01b511ff828ec508b34580ecb409cd73be781c6",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--638091df-9ea6-4b17-8b9c-ae01dd784bee.jpg?p=default&ci_url_encoded=1&ci_sign=ce92fbd5c1b571912bb4ba9977f1c174d56a4527",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--f4071d20-57a4-422b-96fa-05c06785e885.jpg?p=default&ci_url_encoded=1&ci_sign=c72c9c38edbddf4138a90cc865c38ff439a41ac6",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--6a55e112-5932-478b-a07b-577c17758985.jpg?p=default&ci_url_encoded=1&ci_sign=b56f350b19e73ca15ffeaec703739527cac29649",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--70b8eb0d-4d4a-4137-9dd5-a118df6e1241.jpg?p=default&ci_url_encoded=1&ci_sign=687035542b0fbeea1b33ef5ace502e59f565affe",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4639284c-9c5c-431d-8bdf-db72c5166f52.jpg?p=default&ci_url_encoded=1&ci_sign=d5fef249ff14983baa35efb332b4f4ee84d45f30",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--710bce35-1922-4260-94d6-164e9fc3059a.jpg?p=default&ci_url_encoded=1&ci_sign=7c2ef5ce706177495f42533e9d31508a61bcf5ed",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--3b37c9ce-5e7d-47a4-b8d6-32de0b1cc5fd.jpg?p=default&ci_url_encoded=1&ci_sign=60269ef5be04738d658c6f9b63083613facee4d3",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3f286cb-066c-44ff-8615-444d540cfdcd.jpg?p=default&ci_url_encoded=1&ci_sign=93918cd9c97d0fa564f7c46fbad4488d84f8a6bf",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--1a014835-e799-4323-b18c-fb88d657fc38.jpg?p=default&ci_url_encoded=1&ci_sign=ee61d3d718710ac7bc72b99c98d48e2a3cbdce81",
-    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--643e2b39-f078-491a-9faa-d864c378f175.jpg?p=default&ci_url_encoded=1&ci_sign=6d1d78c4723f0581dd3640c8ddfd0c3d8d4d9f80"
-   ],
-   "attempt": "2026-12-27T12:28+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     685000
     ]
    ]
   },
@@ -690,7 +543,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -734,7 +587,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -779,7 +632,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -818,11 +671,158 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
      360000
+    ]
+   ]
+  },
+  {
+   "id": "8d2d4de144e59e",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 685000,
+   "area": 148.0,
+   "land": 1796.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-745cc89d-e2da-49f0-9bd3-bc5313664e40/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4a311c16-4e1a-4a9b-9111-6100db5975f3.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=77c961979efefd2898f77cba58daf645b43d5272",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3e3728c-f121-4f37-b282-50f44f9c4281.jpg?p=default&ci_url_encoded=1&ci_sign=a01b511ff828ec508b34580ecb409cd73be781c6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--638091df-9ea6-4b17-8b9c-ae01dd784bee.jpg?p=default&ci_url_encoded=1&ci_sign=ce92fbd5c1b571912bb4ba9977f1c174d56a4527",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--f4071d20-57a4-422b-96fa-05c06785e885.jpg?p=default&ci_url_encoded=1&ci_sign=c72c9c38edbddf4138a90cc865c38ff439a41ac6",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--6a55e112-5932-478b-a07b-577c17758985.jpg?p=default&ci_url_encoded=1&ci_sign=b56f350b19e73ca15ffeaec703739527cac29649",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--70b8eb0d-4d4a-4137-9dd5-a118df6e1241.jpg?p=default&ci_url_encoded=1&ci_sign=687035542b0fbeea1b33ef5ace502e59f565affe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--4639284c-9c5c-431d-8bdf-db72c5166f52.jpg?p=default&ci_url_encoded=1&ci_sign=d5fef249ff14983baa35efb332b4f4ee84d45f30",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--710bce35-1922-4260-94d6-164e9fc3059a.jpg?p=default&ci_url_encoded=1&ci_sign=7c2ef5ce706177495f42533e9d31508a61bcf5ed",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--3b37c9ce-5e7d-47a4-b8d6-32de0b1cc5fd.jpg?p=default&ci_url_encoded=1&ci_sign=60269ef5be04738d658c6f9b63083613facee4d3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--c3f286cb-066c-44ff-8615-444d540cfdcd.jpg?p=default&ci_url_encoded=1&ci_sign=93918cd9c97d0fa564f7c46fbad4488d84f8a6bf",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--1a014835-e799-4323-b18c-fb88d657fc38.jpg?p=default&ci_url_encoded=1&ci_sign=ee61d3d718710ac7bc72b99c98d48e2a3cbdce81",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/745cc89d-e2da-49f0-9bd3-bc5313664e40--643e2b39-f078-491a-9faa-d864c378f175.jpg?p=default&ci_url_encoded=1&ci_sign=6d1d78c4723f0581dd3640c8ddfd0c3d8d4d9f80"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     685000
+    ]
+   ]
+  },
+  {
+   "id": "4b21688618434c",
+   "city": "Ceyreste",
+   "price": 680000,
+   "area": 107.0,
+   "land": 0.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-ceyreste-13600-bbde2b7e-156b-4fb7-8f43-089cbbba1054/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--5e27a52b-1055-402e-ba7a-c951c9804a3c.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=7c654209bfce8a5fd7688af520b690c1301475f7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--8b639d9a-e9d7-46bc-8825-530291e0c569.jpg?p=default&ci_url_encoded=1&ci_sign=7788f688dbbb46be18b874734c7c0ee55fa1fe5e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--fbbd22b8-603a-4f99-86e3-14807501132f.jpg?p=default&ci_url_encoded=1&ci_sign=d1455dc89cab7ac26f42f08e266c4533ccc31675",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--9a0701cc-bc62-446a-928b-b1690d487299.jpg?p=default&ci_url_encoded=1&ci_sign=842e43b52bfab34dd2ef9de6c622c0f60cf2f292",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--f3064ead-02e0-44b7-9a78-ddbe61410f73.jpg?p=default&ci_url_encoded=1&ci_sign=b43a0f39679c874d764aa88a3a625c7a360aadab",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--194ed86a-ffe4-467a-a550-e6a9b48b0b47.jpg?p=default&ci_url_encoded=1&ci_sign=3018d2ee617e4471922691e64aa209f01e3d3243",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--51b9e053-4947-47f9-a276-b97b5a35a4d8.jpg?p=default&ci_url_encoded=1&ci_sign=691b4e7a7f064130c7a9d6987a95ca5206c0260a",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--825d9b38-215a-4885-bf77-8f588283cd88.jpg?p=default&ci_url_encoded=1&ci_sign=c4fe93a69c26ae43a09e1f88dc0b2d11e7415b25",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--59ca0c9e-61fe-4253-87dc-c7bbdf98f081.jpg?p=default&ci_url_encoded=1&ci_sign=524e61c7fc90412f83e2732d4645b0fa46275dbb",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--bcfb8f34-e762-4117-bde8-4c3025b57202.jpg?p=default&ci_url_encoded=1&ci_sign=641347ddf639abb69508dd6df272435c57e94862",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/bbde2b7e-156b-4fb7-8f43-089cbbba1054--b4d9bfc9-891a-433e-b566-043c9629a545.jpg?p=default&ci_url_encoded=1&ci_sign=c4b2ca415e914495d1295305e1d71b5eca9ef316"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     680000
+    ]
+   ]
+  },
+  {
+   "id": "75127d778a0422",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 585000,
+   "area": 93.2,
+   "land": 0.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t4-saint-cyr-sur-mer-83270-5628c40e-604c-4b57-82bc-fb81ccc374ec/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0c53c721-4846-4fcf-93a4-8d256bef4c77.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=3cd0f77f92a6acd8469fe1e0c7f657e1a0059cb7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--772d683b-39d8-4419-93c1-961fd8d7de2f.jpg?p=default&ci_url_encoded=1&ci_sign=90a53dfa5535170e11cd9d031164690ced4f97ad",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--328f0572-795d-4925-a814-ab7c25c8eece.jpg?p=default&ci_url_encoded=1&ci_sign=54bad67fcdbb51edf1f4a428ff83cb38a57ce912",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--0d7163fe-d2cf-463f-bb93-9557304bc35d.jpg?p=default&ci_url_encoded=1&ci_sign=03f6574f1d6f67eb34e6f85dedcda307508d47e7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--b0dfc207-fd1c-4dc6-97aa-a0c15af84b5d.jpg?p=default&ci_url_encoded=1&ci_sign=177419f080970b5a3718a3ede3a573e26bd3ec48",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--45af5a7e-2e5a-47d7-82d3-9b164d5e710a.jpg?p=default&ci_url_encoded=1&ci_sign=13eeeb9939aa716eaf2ca5baaf0e18a0e2484c0c",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--5dae6753-3753-4f1e-a356-7255a6c1c7f8.jpg?p=default&ci_url_encoded=1&ci_sign=c1f73128611b1d0c7e2873c2d4b2fbe44d81c91f",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--dea76855-86f7-45de-8c91-9a1f29c11b06.jpg?p=default&ci_url_encoded=1&ci_sign=8abd2503d07e1f1b0cc68c0f20246f207c24c8a8",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--2434a78f-1bc9-4045-8012-59b1e7677b83.jpg?p=default&ci_url_encoded=1&ci_sign=08c1d0c936fa152fc3f678f0f42ecddc3a1e0411",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--d45ba959-f860-4ff4-a0a5-a0e9fc9c0a93.jpg?p=default&ci_url_encoded=1&ci_sign=9252e8bf95ecc77331a79009decbf9584fc83172",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--f68cf159-ed53-4ae9-bf66-14468b7a4999.jpg?p=default&ci_url_encoded=1&ci_sign=27e5150fede6a915ce600168c104d190f7f6cac7",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--529a23ae-acac-49c0-a4cf-ccd5d226af28.jpg?p=default&ci_url_encoded=1&ci_sign=7c1722fe3a39e41d73708889c3b3ef611320ebfe",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/5628c40e-604c-4b57-82bc-fb81ccc374ec--e93d4752-d435-4149-8c36-308184e8fd6b.jpg?p=default&ci_url_encoded=1&ci_sign=27e981f434bcadedbb224a09009c8e58ac59ae25"
+   ],
+   "attempt": "2026-12-27T12:28+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     585000
+    ]
+   ]
+  },
+  {
+   "id": "e0e9fdcb5c2158",
+   "city": "Saint-Cyr-sur-Mer",
+   "price": 863200,
+   "area": 155.9,
+   "land": 564.0,
+   "rooms": 5,
+   "kind": "house",
+   "tags": [
+    "Terrasse",
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "Orpi",
+   "url": "https://www.orpi.com/annonce-vente-maison-t5-saint-cyr-sur-mer-83270-cb970350-db15-4a3c-9f72-986cb3e0f8b2/",
+   "photo": "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
+   "photos": [
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--49670f0c-9b8f-4aec-bc77-c0cb7ad962ab.jpg?p=estate-result-item&ci_url_encoded=1&ci_sign=8e4035064b8630933c66a6d0816dcc9861f8ad0e",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--06a4b07d-1d74-42a2-8ac0-402701f33f94.jpg?p=default&ci_url_encoded=1&ci_sign=66cbf2c13c1ed552a39891a58d07f72322095fa3",
+    "https://cutjhqvjma.cloudimg.io/_prod_/sweepbright-s3/cb970350-db15-4a3c-9f72-986cb3e0f8b2--58616ba2-4200-4b57-a062-15b2960eace7.jpg?p=default&ci_url_encoded=1&ci_sign=ffb19f487255eadf8556078f5ed2cad5c296c0a6"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     863200
     ]
    ]
   },
@@ -861,7 +861,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -898,7 +898,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -943,7 +943,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -989,7 +989,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1028,7 +1028,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1068,7 +1068,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1110,7 +1110,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1139,7 +1139,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/12/14/01a274ff24d9140e2c5671c25cba061e.jpg?format=auto&width=800"
    ],
    "first": "2026-12-29",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-29",
@@ -1168,7 +1168,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/08/27/0198eb7474641cffa0ee259d62407c21.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1195,7 +1195,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-11/product-2236068-2.jpg?ts=202611250915&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1226,7 +1226,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-11/product-2235237-3.jpg?ts=202611241123&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1254,7 +1254,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/11/01a1c9d4b50b6cb253f8f2940205c1ae.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1283,7 +1283,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/03/01a1a0ed3868723f1a8165f380605d60.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1311,7 +1311,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/04/01a1a7eab24f73a052a23cb13cbce519.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1341,7 +1341,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/12/01a1cf1223e77821af13dcc52c3564d1.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1369,7 +1369,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/07/01a1168ffaee734d75f4a8ffc6ce5c9f.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1395,7 +1395,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2187616-3.jpg?ts=202609280857&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1424,7 +1424,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d74db39f43f886aa40b7815810ac.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1454,7 +1454,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2183358-3.jpg?ts=202610221123&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1482,7 +1482,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2175100-1.jpg?ts=202609101539&format=auto&width=600"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1511,7 +1511,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/05/01a0703d66bf75c9c660e8575bfb922f.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1541,7 +1541,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/10/019feba62aeecdfbf8fbfb58d8daaaaa.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1570,7 +1570,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117033-3.jpg?ts=202607031140&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1599,7 +1599,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-06/product-2117035-3.jpg?ts=202607021401&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1628,7 +1628,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/08/019ea7d005e0e82803809014984e7f49.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1658,7 +1658,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/05/22/019e5118ce25d3734081e078c9bb347d.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1687,7 +1687,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/12/03/019ae4ea8ff39c33ed075a816a61c334.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1716,7 +1716,7 @@
     "https://images.iadfrance.fr/photos/realestate/2021-02/product-908900-3.jpg?ts=202103031854&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1744,40 +1744,11 @@
     "https://images.iadfrance.fr/property/broadcast/2026/12/28/01a2bcd97241471e7c0ff69834a108f6.jpg?format=auto&width=800"
    ],
    "first": "2026-12-29",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-29",
      850000
-    ]
-   ]
-  },
-  {
-   "id": "d1b4d43125a304",
-   "city": "Ceyreste",
-   "price": 1450000,
-   "area": 170.0,
-   "land": 1000.0,
-   "rooms": 4,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse",
-    "Piscine"
-   ],
-   "src": "iad",
-   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-ceyreste-170m2/r2181898",
-   "photo": "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
-   "photos": [
-    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
-    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a283555889b8d828cc36b9bce82861.jpg?format=auto&width=800"
-   ],
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     1450000
     ]
    ]
   },
@@ -1802,7 +1773,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebb01983e313316d754fd9355e77f.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1832,7 +1803,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/25/01a0d854158ff33810dc2c848545bb56.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1862,7 +1833,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/11/019ff17c8e99a40eb89c9bccb8a01726.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1891,7 +1862,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/07/15/019f671fabcbbc1ff3fd7a43a71b2514.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1919,7 +1890,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/03/25/019d251c89b3f785fdcae2445871e1f7.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1948,7 +1919,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/02/23/019c89bb4fd6d82b68693f98eac23213.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -1977,7 +1948,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/11/06/01a1b1223d502996f65f8fb530a4cc8c.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2002,7 +1973,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a1693b697f069038370e910873b45c.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2031,7 +2002,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/23/01a16820889023585e7e8799450a1ad4.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2060,7 +2031,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/12/01a12edab88b69b846df01f62129e494.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2088,7 +2059,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/24/01a0d40354fbfc5521bc9d8e490ce6ab.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2118,7 +2089,7 @@
     "https://images.iadfrance.fr/photos/realestate/2026-09/product-2190126-3.jpg?ts=202610191152&format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2145,7 +2116,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/08/22/01a02a24c152e889f49aab150b16e131.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2174,7 +2145,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/22/01a0c971df23f919e7a9cae54b967193.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2202,7 +2173,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/05/29/019e743d5710a99a4f38e6a26c3a0996.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2232,7 +2203,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/17/019ed6cde390f2ad627f21b249c246e7.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2260,7 +2231,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/06/12/019ebcafdf496f719499219c2986c259.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2290,7 +2261,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/02/16/019c65b61c0220f928ae4c494397496b.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2319,7 +2290,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/12/16/019b26cc994f717342f4e9970fa2b9be.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2347,7 +2318,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/10/21/01a15f1697d5e6bcb6370d8dbdade408.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2376,7 +2347,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/09/04/01a06b526692df038d7f4565ac5234b2.jpg?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2403,7 +2374,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/07/03/019f28e327214c064b6abb1f1bdb1391.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2433,7 +2404,7 @@
     "https://images.iadfrance.fr/property/broadcast/2026/01/10/019ba4ff3eba78a38c13885505ab3d35.png?format=auto&width=800"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2462,7 +2433,7 @@
     "https://images.iadfrance.fr/property/broadcast/2025/11/19/019a9c754bd0558980478780b26687ff.jpg?format=auto&width=600"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2494,7 +2465,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34408596/x6b32c96f508d8?w=768&h=576&q=70"
    ],
    "first": "2026-12-29",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-29",
@@ -2526,7 +2497,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34393225/x6b2a8063d9bd4?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2558,7 +2529,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2591,7 +2562,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2623,7 +2594,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2658,7 +2629,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2689,7 +2660,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2720,7 +2691,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34408685/x6b32ccfb780df?w=768&h=576&q=70"
    ],
    "first": "2026-12-29",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-29",
@@ -2752,7 +2723,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34373210/x6b291e693800f?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2786,7 +2757,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2818,7 +2789,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2850,7 +2821,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2883,7 +2854,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2917,7 +2888,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -2950,7 +2921,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34412974/x6b344f21a10c2?w=768&h=576&q=70"
    ],
    "first": "2026-12-30",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-30",
@@ -2982,7 +2953,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34402358/x6b2de77c0acc2?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3015,7 +2986,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3041,9 +3012,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318061/x6b13ac06b771a?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T22:43+01:00",
+   "attempt": "2027-01-02T04:31+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3074,7 +3045,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3100,9 +3071,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34318058/x6b13abff7e995?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T22:43+01:00",
+   "attempt": "2027-01-02T04:31+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3135,7 +3106,7 @@
     "https://www.lesiteimmo.com/api/listing-image/33836084/x6ac8268e20843?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3170,7 +3141,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3203,77 +3174,11 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
      695000
-    ]
-   ]
-  },
-  {
-   "id": "0f1877e2c19b84",
-   "city": "Ceyreste",
-   "price": 2980000,
-   "area": 258.0,
-   "land": 0.0,
-   "rooms": 7,
-   "kind": "house",
-   "tags": [
-    "Jardin",
-    "Terrasse",
-    "Stationnement",
-    "Vue mer"
-   ],
-   "src": "LeSiteImmo",
-   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/ceyreste-13600/32933209",
-   "photo": "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
-   "photos": [
-    "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4fee?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff1?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff5?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff8?w=704&h=458&q=80"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     2980000
-    ]
-   ]
-  },
-  {
-   "id": "6b01fbf1c4bd05",
-   "city": "La Ciotat",
-   "price": 2990000,
-   "area": 260.0,
-   "land": 0.0,
-   "rooms": 11,
-   "kind": "house",
-   "tags": [
-    "Stationnement",
-    "Piscine"
-   ],
-   "src": "LeSiteImmo",
-   "url": "https://www.lesiteimmo.com/acheter/maison-11pieces/la-ciotat-13600/31599187",
-   "photo": "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
-   "photos": [
-    "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee7?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee9?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eeb?w=704&h=458&q=80",
-    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eed?w=704&h=458&q=80"
-   ],
-   "attempt": "2026-12-27T12:41+01:00",
-   "first": "2026-12-27",
-   "seen": "2027-01-01",
-   "history": [
-    [
-     "2026-12-27",
-     2990000
     ]
    ]
   },
@@ -3302,7 +3207,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3336,11 +3241,77 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
      336000
+    ]
+   ]
+  },
+  {
+   "id": "0f1877e2c19b84",
+   "city": "Ceyreste",
+   "price": 2980000,
+   "area": 258.0,
+   "land": 0.0,
+   "rooms": 7,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Stationnement",
+    "Vue mer"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-7pieces/ceyreste-13600/32933209",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/32933209/x69e21f7cc4fe7?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4fee?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff1?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff5?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/32933209/x69e21f7cc4ff8?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     2980000
+    ]
+   ]
+  },
+  {
+   "id": "6b01fbf1c4bd05",
+   "city": "La Ciotat",
+   "price": 2990000,
+   "area": 260.0,
+   "land": 0.0,
+   "rooms": 11,
+   "kind": "house",
+   "tags": [
+    "Stationnement",
+    "Piscine"
+   ],
+   "src": "LeSiteImmo",
+   "url": "https://www.lesiteimmo.com/acheter/maison-11pieces/la-ciotat-13600/31599187",
+   "photo": "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
+   "photos": [
+    "https://www.lesiteimmo.com/api/listing-image/31599187/x68770c6fa1ee3?w=768&h=576&q=70",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee7?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1ee9?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eeb?w=704&h=458&q=80",
+    "https://media.studio-net.fr/biens/31599187/x68770c6fa1eed?w=704&h=458&q=80"
+   ],
+   "attempt": "2026-12-27T12:41+01:00",
+   "first": "2026-12-27",
+   "seen": "2027-01-02",
+   "history": [
+    [
+     "2026-12-27",
+     2990000
     ]
    ]
   },
@@ -3368,7 +3339,7 @@
     "https://www.lesiteimmo.com/api/listing-image/34097788/x6af67ac58b252?w=768&h=576&q=70"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3394,9 +3365,9 @@
    "photos": [
     "https://www.lesiteimmo.com/api/listing-image/34093037/x6afcf6b914039?w=768&h=576&q=70"
    ],
-   "attempt": "2027-01-01T22:43+01:00",
+   "attempt": "2027-01-02T04:31+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3428,7 +3399,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3461,7 +3432,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3492,7 +3463,7 @@
    ],
    "attempt": "2026-12-27T12:28+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3524,7 +3495,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3556,7 +3527,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3589,7 +3560,7 @@
    ],
    "attempt": "2026-12-27T12:41+01:00",
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3615,7 +3586,7 @@
     "https://files.lalliance.fr/ubiflow/363ef96f1c2fc3b1b9d0fc465a97be6cceb561df.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3639,7 +3610,7 @@
     "https://files.lalliance.fr/entities/d33604edbd0058fe37a57769a129ff4da67c0600.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3663,7 +3634,7 @@
     "https://files.lalliance.fr/entities/40883a9a55b4f7e0051f7d83fe37312b7c4f4ee0.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3689,7 +3660,7 @@
     "https://files.lalliance.fr/entities/cf0a5be8aeb7975981c2a2dfd63c41f9df616e95.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3715,7 +3686,7 @@
     "https://files.lalliance.fr/entities/7d74c3881900655e6fed819ae48759e90634bb10.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3741,7 +3712,7 @@
     "https://files.lalliance.fr/entities/dbbccb6c2f65492524d3af155f3ceca7466b526d.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3765,7 +3736,7 @@
     "https://files.lalliance.fr/entities/ddeb6f3b84f2720151f601e0d1fe75e0958cf6fb.jpeg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
@@ -3791,7 +3762,7 @@
     "https://files.lalliance.fr/vitahome/412ea22ba6ffeab7411bcfd79046a28e18eb3a94.jpeg"
    ],
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3814,7 +3785,7 @@
    "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395948",
    "photo": "",
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3837,7 +3808,7 @@
    "url": "https://www.terrain-construction.com/terrain-a-vendre/var-83/st-cyr-sur-mer-83270/355395951",
    "photo": "",
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3863,7 +3834,7 @@
     "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
    ],
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3890,7 +3861,7 @@
     "https://files.lalliance.fr/vitahome/3ce8a4d35ee97eba166ab132487a66387ad53694.jpeg"
    ],
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3916,7 +3887,7 @@
     "https://files.lalliance.fr/vitahome/8d648aee83388c77b4e05cefe369000ca37a723d.jpeg"
    ],
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3942,7 +3913,7 @@
     "https://files.lalliance.fr/vitahome/1051f23f0b92467435c98e61e34d1a38ec29605d.jpeg"
    ],
    "first": "2027-01-01",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2027-01-01",
@@ -3966,11 +3937,40 @@
     "https://www.century21.fr/imagesBien/s3/202/241/c21_202_241_19438_8_103625FF-69EE-4AD8-AAFE-A91D1A7F66A4.jpg"
    ],
    "first": "2026-12-27",
-   "seen": "2027-01-01",
+   "seen": "2027-01-02",
    "history": [
     [
      "2026-12-27",
      770000
+    ]
+   ]
+  },
+  {
+   "id": "d1b4d43125a304",
+   "city": "Ceyreste",
+   "price": 1450000,
+   "area": 170.0,
+   "land": 1000.0,
+   "rooms": 4,
+   "kind": "house",
+   "tags": [
+    "Jardin",
+    "Terrasse",
+    "Piscine"
+   ],
+   "src": "iad",
+   "url": "https://www.iadfrance.fr/annonce/maison-vente-4-pieces-ceyreste-170m2/r2181898",
+   "photo": "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
+   "photos": [
+    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a2835552a2b8f00334adf89728728c.jpg?format=auto&width=600",
+    "https://images.iadfrance.fr/property/broadcast/2026/12/17/01a283555889b8d828cc36b9bce82861.jpg?format=auto&width=800"
+   ],
+   "first": "2026-12-27",
+   "seen": "2027-01-01",
+   "history": [
+    [
+     "2026-12-27",
+     1450000
     ]
    ]
   },
